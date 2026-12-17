@@ -491,18 +491,16 @@
   }
 
   .check-preview-list li {
-    display: flex;
-    align-items: baseline;
-    justify-content: center;
-    gap: 7px;
+    display: block;
+    text-align: center;
   }
 
   .check-preview-list li::before {
     content: "✦";
     color: var(--champagne);
     font-size: 0.68rem;
-    flex-shrink: 0;
-    transform: translateY(-1px);
+    margin-right: 6px;
+    vertical-align: 1px;
   }
 
   .primary-action-btn {
@@ -1343,11 +1341,11 @@
     <header class="editorial-intro">
       <p class="intro-eyebrow">FAMILY &amp; FUTURE STYLE</p>
       <h1 class="page-title">
-        <span class="ib">おふたりの未来と、</span><span class="ib"><span class="accent">家族とお金</span>の準備診断</span>
+        おふたりの未来と、<span class="ib"><span class="accent">家族とお金</span>の準備診断</span>
       </h1>
       <p class="lead">
-        <span class="ib">「いつか家族が</span><span class="ib">増えたらいいな」と</span><span class="ib">思ったら。</span><br>
-        <span class="ib">5つの質問で、</span><span class="ib">今のおふたりに合った</span><span class="ib">お金の備え方が</span><span class="ib">見つかります。</span>
+        「いつか家族が増えたらいいな」と思ったら。<br>
+        5つの質問で、今のおふたりに合ったお金の備え方が見つかります。
       </p>
     </header>
 
@@ -1415,20 +1413,20 @@
           </div>
 
           <h2 class="start-catch">
-            <span class="ib">妊活・出産・</span><span class="ib">子育てのお金のこと、</span><br>
-            <span class="ib">「何から備えればいい？」を</span><span class="ib">わかりやすく整理。</span>
+            妊活・出産・子育てのお金のこと、<br>
+            「何から備えればいい？」をわかりやすく整理。
           </h2>
           <p class="start-description">
-            <span class="ib">子どもを迎える</span><span class="ib">未来に向けて</span><span class="ib">気になるお金の話は、</span><span class="ib">おふたりの暮らし方や</span><span class="ib">価値観によって</span><span class="ib">さまざまです。</span><br>
-            <span class="ib">直感で5問に</span><span class="ib">答えるだけで、</span><span class="ib">今のおふたりに</span><span class="ib">ぴったりな</span><span class="ib">「家計準備のスタイル」と</span><span class="ib">「安心のヒント」が</span><span class="ib">わかります。</span>
+            子どもを迎える未来に向けて気になるお金の話は、おふたりの暮らし方や価値観によってさまざまです。<br>
+            直感で5問に答えるだけで、今のおふたりにぴったりな「家計準備のスタイル」と「安心のヒント」がわかります。
           </p>
 
           <div class="check-preview">
             <p class="check-preview-title">この診断でわかる3つのこと</p>
             <ul class="check-preview-list">
-              <li><span><span class="ib">今のおふたりに合った</span><span class="ib">「お金と家計の</span><span class="ib">準備スタイル」</span></span></li>
-              <li><span><span class="ib">見落としがちな</span><span class="ib">「費用・支援制度・</span><span class="ib">もしもの備え」</span></span></li>
-              <li><span><span class="ib">無理なく始められる、</span><span class="ib">これからの</span><span class="ib">家計設計のヒント</span></span></li>
+              <li>今のおふたりに合った「お金と家計の準備スタイル」</li>
+              <li>見落としがちな「費用・支援制度・もしもの備え」</li>
+              <li>無理なく始められる、これからの家計設計のヒント</li>
             </ul>
           </div>
 
@@ -1437,7 +1435,7 @@
             <i data-lucide="arrow-right"></i>
           </button>
           <p class="privacy-note">
-            <span class="ib">※氏名やメールアドレスなどの</span><span class="ib">入力は一切ありません</span>
+            ※氏名やメールアドレスなどの入力は一切ありません
           </p>
         </div>
       </article>
@@ -1465,26 +1463,26 @@
           </div>
 
           <h2 class="question-heading">
-            <span class="ib">「いつか家族が</span><span class="ib">増えたらいいな」と</span><span class="ib">思ったとき、</span><span class="ib">お金のことで</span><span class="ib">最初に気になりそうなのは？</span>
+            「いつか家族が増えたらいいな」と思ったとき、お金のことで最初に気になりそうなのは？
           </h2>
           <p class="question-subhint">
-            <span class="ib">今の気持ちに</span><span class="ib">いちばん近いものを</span><span class="ib">選んでみてください</span>
+            今の気持ちにいちばん近いものを選んでみてください
           </p>
 
           <div class="answers">
             <button class="answer-button" data-type="A" type="button">
               <span class="answer-key">A</span>
-              <span class="answer-copy"><span class="ib">妊活〜出産・</span><span class="ib">子育てまでに</span><span class="ib">「いつ・いくら</span><span class="ib">必要か」の</span><span class="ib">リアルな目安を</span><span class="ib">知りたい</span></span>
+              <span class="answer-copy">妊活〜出産・子育てまでに「いつ・いくら必要か」のリアルな目安を知りたい</span>
               <i data-lucide="chevron-right"></i>
             </button>
             <button class="answer-button" data-type="B" type="button">
               <span class="answer-key">B</span>
-              <span class="answer-copy"><span class="ib">子どもが</span><span class="ib">生まれたあと、</span><span class="ib">ふたりの働き方や</span><span class="ib">毎月の家計が</span><span class="ib">どう変わるか</span><span class="ib">知りたい</span></span>
+              <span class="answer-copy">子どもが生まれたあと、ふたりの働き方や毎月の家計がどう変わるか知りたい</span>
               <i data-lucide="chevron-right"></i>
             </button>
             <button class="answer-button" data-type="C" type="button">
               <span class="answer-key">C</span>
-              <span class="answer-copy"><span class="ib">まずは補助金や</span><span class="ib">手当など、</span><span class="ib">どんなサポートが</span><span class="ib">受けられるのか</span><span class="ib">気軽に知っておきたい</span></span>
+              <span class="answer-copy">まずは補助金や手当など、どんなサポートが受けられるのか気軽に知っておきたい</span>
               <i data-lucide="chevron-right"></i>
             </button>
           </div>
@@ -1514,26 +1512,26 @@
           </div>
 
           <h2 class="question-heading">
-            <span class="ib">妊娠・出産や</span><span class="ib">子育てでもらえる</span><span class="ib">「補助金・公的制度」について、</span><span class="ib">今の状況に</span><span class="ib">近いのは？</span>
+            妊娠・出産や子育てでもらえる「補助金・公的制度」について、今の状況に近いのは？
           </h2>
           <p class="question-subhint">
-            <span class="ib">実は申請しないと</span><span class="ib">受け取れないお金も</span><span class="ib">たくさんあります</span>
+            実は申請しないと受け取れないお金もたくさんあります
           </p>
 
           <div class="answers">
             <button class="answer-button" data-type="A" type="button">
               <span class="answer-key">A</span>
-              <span class="answer-copy"><span class="ib">制度の名前は</span><span class="ib">聞くけれど、</span><span class="ib">支援を差し引いて</span><span class="ib">「実質いくら</span><span class="ib">貯めればいいか」</span><span class="ib">整理したい</span></span>
+              <span class="answer-copy">制度の名前は聞くけれど、支援を差し引いて「実質いくら貯めればいいか」整理したい</span>
               <i data-lucide="chevron-right"></i>
             </button>
             <button class="answer-button" data-type="B" type="button">
               <span class="answer-key">B</span>
-              <span class="answer-copy"><span class="ib">育休中の</span><span class="ib">給付金などを</span><span class="ib">含めて、</span><span class="ib">今の生活ペースを</span><span class="ib">無理なく保てるか</span><span class="ib">確認したい</span></span>
+              <span class="answer-copy">育休中の給付金などを含めて、今の生活ペースを無理なく保てるか確認したい</span>
               <i data-lucide="chevron-right"></i>
             </button>
             <button class="answer-button" data-type="C" type="button">
               <span class="answer-key">C</span>
-              <span class="answer-copy"><span class="ib">どんな制度が</span><span class="ib">あるのか</span><span class="ib">ほとんど知らないので、</span><span class="ib">イチから</span><span class="ib">わかりやすく</span><span class="ib">教えてほしい</span></span>
+              <span class="answer-copy">どんな制度があるのかほとんど知らないので、イチからわかりやすく教えてほしい</span>
               <i data-lucide="chevron-right"></i>
             </button>
           </div>
@@ -1563,26 +1561,26 @@
           </div>
 
           <h2 class="question-heading">
-            <span class="ib">妊娠・出産時の</span><span class="ib">急な入院や、</span><span class="ib">想定外の出費への</span><span class="ib">備えについて</span><span class="ib">イメージはありますか？</span>
+            妊娠・出産時の急な入院や、想定外の出費への備えについてイメージはありますか？
           </h2>
           <p class="question-subhint">
-            <span class="ib">通常費用だけでなく</span><span class="ib">「もしもの時の医療費・休業」も</span><span class="ib">大切な視点です</span>
+            通常費用だけでなく「もしもの時の医療費・休業」も大切な視点です
           </p>
 
           <div class="answers">
             <button class="answer-button" data-type="A" type="button">
               <span class="answer-key">A</span>
-              <span class="answer-copy"><span class="ib">もし入院したら</span><span class="ib">どのくらいの費用が</span><span class="ib">必要で、</span><br><span class="ib">今の貯蓄や</span><span class="ib">公的保障で</span><span class="ib">賄えるのか</span><span class="ib">確認しておきたい</span></span>
+              <span class="answer-copy">もし入院したらどのくらいの費用が必要で、<br>今の貯蓄や公的保障で賄えるのか確認しておきたい</span>
               <i data-lucide="chevron-right"></i>
             </button>
             <button class="answer-button" data-type="B" type="button">
               <span class="answer-key">B</span>
-              <span class="answer-copy"><span class="ib">今の暮らしも</span><span class="ib">大切にしながら、</span><span class="ib">急な出費にも</span><span class="ib">慌てない</span><span class="ib">家計のゆとりを</span><span class="ib">作っておきたい</span></span>
+              <span class="answer-copy">今の暮らしも大切にしながら、急な出費にも慌てない家計のゆとりを作っておきたい</span>
               <i data-lucide="chevron-right"></i>
             </button>
             <button class="answer-button" data-type="C" type="button">
               <span class="answer-key">C</span>
-              <span class="answer-copy"><span class="ib">妊娠中に</span><span class="ib">入院するケースが</span><span class="ib">あるのも</span><span class="ib">知らなかったので、</span><span class="ib">基本から</span><span class="ib">聞いておきたい</span></span>
+              <span class="answer-copy">妊娠中に入院するケースがあるのも知らなかったので、基本から聞いておきたい</span>
               <i data-lucide="chevron-right"></i>
             </button>
           </div>
@@ -1612,26 +1610,26 @@
           </div>
 
           <h2 class="question-heading">
-            <span class="ib">将来のお金や</span><span class="ib">家計設計について</span><span class="ib">調べたり、</span><span class="ib">パートナーと</span><span class="ib">話すときに</span><span class="ib">感じることは？</span>
+            将来のお金や家計設計について調べたり、パートナーと話すときに感じることは？
           </h2>
           <p class="question-subhint">
-            <span class="ib">SNSの体験談は</span><span class="ib">家庭ごとに</span><span class="ib">条件が違うため</span><span class="ib">比較が難しいです</span>
+            SNSの体験談は家庭ごとに条件が違うため比較が難しいです
           </p>
 
           <div class="answers">
             <button class="answer-button" data-type="A" type="button">
               <span class="answer-key">A</span>
-              <span class="answer-copy"><span class="ib">WEBやSNS等の</span><span class="ib">断片的な情報ではなく、</span><span class="ib">お金のプロ（FP）から</span><span class="ib">根拠のある数字を</span><span class="ib">聞いて整理したい</span></span>
+              <span class="answer-copy">WEBやSNS等の断片的な情報ではなく、お金のプロ（FP）から根拠のある数字を聞いて整理したい</span>
               <i data-lucide="chevron-right"></i>
             </button>
             <button class="answer-button" data-type="B" type="button">
               <span class="answer-key">B</span>
-              <span class="answer-copy"><span class="ib">自分だけで抱えず、</span><span class="ib">パートナーと</span><span class="ib">自然なきっかけで</span><span class="ib">家計の目線を</span><span class="ib">合わせられたら嬉しい</span></span>
+              <span class="answer-copy">自分だけで抱えず、パートナーと自然なきっかけで家計の目線を合わせられたら嬉しい</span>
               <i data-lucide="chevron-right"></i>
             </button>
             <button class="answer-button" data-type="C" type="button">
               <span class="answer-key">C</span>
-              <span class="answer-copy"><span class="ib">情報が多すぎて</span><span class="ib">何から調べれば良いか</span><span class="ib">分からないので、</span><span class="ib">大事な要点だけ</span><span class="ib">シンプルに知りたい</span></span>
+              <span class="answer-copy">情報が多すぎて何から調べれば良いか分からないので、大事な要点だけシンプルに知りたい</span>
               <i data-lucide="chevron-right"></i>
             </button>
           </div>
@@ -1660,26 +1658,26 @@
           </div>
 
           <h2 class="question-heading">
-            <span class="ib">おふたりの未来の</span><span class="ib">お金について、</span><span class="ib">今もらったら</span><span class="ib">一番うれしい</span><span class="ib">アドバイスは</span><span class="ib">どれですか？</span>
+            おふたりの未来のお金について、今もらったら一番うれしいアドバイスはどれですか？
           </h2>
           <p class="question-subhint">
-            <span class="ib">最後の質問です。</span><span class="ib">直感でお選びください</span>
+            最後の質問です。直感でお選びください
           </p>
 
           <div class="answers">
             <button class="answer-button" data-type="A" type="button">
               <span class="answer-key">A</span>
-              <span class="answer-copy"><span class="ib">子育てや教育費までの</span><span class="ib">見通しと</span><span class="ib">目標貯蓄額が</span><span class="ib">はっきり分かり、</span><span class="ib">「これなら大丈夫」と</span><span class="ib">思える</span><span class="ib">資金計画のコツ</span></span>
+              <span class="answer-copy">子育てや教育費までの見通しと目標貯蓄額がはっきり分かり、「これなら大丈夫」と思える資金計画のコツ</span>
               <i data-lucide="chevron-right"></i>
             </button>
             <button class="answer-button" data-type="B" type="button">
               <span class="answer-key">B</span>
-              <span class="answer-copy"><span class="ib">育休や働き方の</span><span class="ib">変化があっても、</span><span class="ib">無理なく続けられる</span><span class="ib">家計設計のコツ</span></span>
+              <span class="answer-copy">育休や働き方の変化があっても、無理なく続けられる家計設計のコツ</span>
               <i data-lucide="chevron-right"></i>
             </button>
             <button class="answer-button" data-type="C" type="button">
               <span class="answer-key">C</span>
-              <span class="answer-copy"><span class="ib">気負わずに</span><span class="ib">「まずはここから</span><span class="ib">始めよう」と思える、</span><span class="ib">分かりやすい</span><span class="ib">お金の基礎</span></span>
+              <span class="answer-copy">気負わずに「まずはここから始めよう」と思える、分かりやすいお金の基礎</span>
               <i data-lucide="chevron-right"></i>
             </button>
           </div>
@@ -1712,13 +1710,13 @@
           <div class="prepare-point-box">
             <h3 class="result-sub-title">
               <i data-lucide="check-circle-2"></i>
-              <span><span class="ib">今のおふたりに</span><span class="ib">おすすめの準備ポイント</span></span>
+              <span>今のおふたりにおすすめの準備ポイント</span>
             </h3>
             <p class="prepare-point-text" id="resultHint"></p>
           </div>
 
           <p class="disclaimer">
-            <span class="ib">※この診断は</span><span class="ib">回答傾向に合わせた</span><span class="ib">情報整理のための</span><span class="ib">簡易コンテンツであり、</span><span class="ib">個別の家計診断や</span><span class="ib">ライフプラン判定を</span><span class="ib">行うものではありません。</span>
+            ※この診断は回答傾向に合わせた情報整理のための簡易コンテンツであり、個別の家計診断やライフプラン判定を行うものではありません。
           </p>
         </div>
       </article>
@@ -1729,7 +1727,7 @@
       <div class="bridge-ribbon">
         <div class="bridge-connector" aria-hidden="true"></div>
         <div class="bridge-bubble" id="personalBridgeCopy">
-          <span class="ib">妊活や将来のお金に</span><span class="ib">まつわる知識を、</span><span class="ib">プロから分かりやすく</span><span class="ib">学んでみませんか？</span>
+          妊活や将来のお金にまつわる知識を、プロから分かりやすく学んでみませんか？
         </div>
       </div>
 
@@ -1743,11 +1741,11 @@
             <span class="seminar-tag-fp">FP（お金の専門家）が解説</span>
           </div>
           <h2 class="seminar-title">
-            <span class="ib">おふたりの未来が</span><span class="ib">ぐっと安心になる</span><br>
-            <span class="ib"><span class="hl">「妊活・出産・</span></span><span class="ib"><span class="hl">子育てのお金」</span>講座</span>
+            おふたりの未来がぐっと安心になる<br>
+            <span class="hl">「妊活・出産・</span><span class="ib"><span class="hl">子育てのお金」</span>講座</span>
           </h2>
           <p class="seminar-lead">
-            <span class="ib">ネット検索だけでは</span><span class="ib">分かりにくい費用や制度、</span><span class="ib">その後の家計設計まで、</span><span class="ib">FPがわかりやすく整理して</span><span class="ib">お伝えします。</span>
+            ネット検索だけでは分かりにくい費用や制度、その後の家計設計まで、FPがわかりやすく整理してお伝えします。
           </p>
         </div>
 
@@ -1766,24 +1764,24 @@
           <div class="curriculum-card">
             <div class="curriculum-icon c1"><i data-lucide="coins"></i></div>
             <div class="curriculum-body">
-              <strong><span class="ib">妊活〜出産・子育ての</span><span class="ib">「リアルな費用」と</span><span class="ib">支援制度</span></strong>
-              <p><span class="ib">一時金や手当などの</span><span class="ib">公的サポートを</span><span class="ib">差し引いて、</span><span class="ib">「いつ・実質いくら</span><span class="ib">準備すれば安心か」が</span><span class="ib">すっきりわかります。</span></p>
+              <strong>妊活〜出産・子育ての「リアルな費用」と支援制度</strong>
+              <p>一時金や手当などの公的サポートを差し引いて、「いつ・実質いくら準備すれば安心か」がすっきりわかります。</p>
             </div>
           </div>
 
           <div class="curriculum-card">
             <div class="curriculum-icon c2"><i data-lucide="umbrella"></i></div>
             <div class="curriculum-body">
-              <strong><span class="ib">急な入院など</span><span class="ib">「妊娠・出産時の</span><span class="ib">もしも」への備え</span></strong>
-              <p><span class="ib">「急な入院になったら</span><span class="ib">いくらかかる？</span><span class="ib">今の貯蓄や</span><span class="ib">公的保障で賄える？」など、</span><span class="ib">知っておくと心強い</span><span class="ib">備え方を解説します。</span></p>
+              <strong>急な入院など「妊娠・出産時のもしも」への備え</strong>
+              <p>「急な入院になったらいくらかかる？今の貯蓄や公的保障で賄える？」など、知っておくと心強い備え方を解説します。</p>
             </div>
           </div>
 
           <div class="curriculum-card">
             <div class="curriculum-icon c3"><i data-lucide="home"></i></div>
             <div class="curriculum-body">
-              <strong><span class="ib">育休・出産後の</span><span class="ib">「無理のない</span><span class="ib">おふたりの家計設計」</span></strong>
-              <p><span class="ib">働き方や</span><span class="ib">収入の変化から</span><span class="ib">将来の教育費まで、</span><span class="ib">今の暮らしも</span><span class="ib">楽しみながら</span><span class="ib">おふたりらしく備える</span><span class="ib">コツが学べます。</span></p>
+              <strong>育休・出産後の「無理のないおふたりの家計設計」</strong>
+              <p>働き方や収入の変化から将来の教育費まで、今の暮らしも楽しみながらおふたりらしく備えるコツが学べます。</p>
             </div>
           </div>
         </div>
@@ -1799,11 +1797,11 @@
         <!-- 申し込みボタン -->
         <div class="cta-action-area">
           <a class="seminar-cta-button" href="https://www.bridal-produce.co.jp/members/lifesupport/money/index.html" id="seminarCtaLink">
-            <span><span class="ib">無料セミナーの</span><span class="ib">詳細・日程を見てみる</span></span>
+            <span>無料セミナーの詳細・日程を見てみる</span>
             <i data-lucide="arrow-right"></i>
           </a>
           <p class="seminar-cta-note">
-            <span class="ib">※スマホから簡単1分／</span><span class="ib">まずは情報収集だけの</span><span class="ib">ご参加も大歓迎です</span>
+            ※スマホから簡単1分／まずは情報収集だけのご参加も大歓迎です
           </p>
         </div>
       </div>
@@ -1811,8 +1809,8 @@
       <!-- 個別相談案内 -->
       <div class="consult-box">
         <p class="consult-lead">
-          <span class="ib">「おふたりの</span><span class="ib">状況に合わせて</span><span class="ib">FPと直接話したい」という方は、</span><br>
-          <span class="ib">ぜひ個別相談を</span><span class="ib">ご利用ください。</span>
+          「おふたりの状況に合わせてFPと直接話したい」という方は、<br>
+          ぜひ個別相談をご利用ください。
         </p>
         <a class="consult-cta-button" href="https://forms.gle/ZKc7iFSYqfWxuNuV6" target="_blank" rel="noopener noreferrer">
           <span>個別相談はこちらから</span>
@@ -1829,7 +1827,7 @@
     </section>
 
     <footer class="quiet-footer">
-      <span class="ib">FAMILY &amp; FUTURE STYLE｜</span><span class="ib">おふたりの未来に、</span><span class="ib">納得できるお金の準備を。</span>
+      FAMILY &amp; FUTURE STYLE｜おふたりの未来に、納得できるお金の準備を。
     </footer>
   </main>
 </div>
@@ -1891,11 +1889,11 @@
           <circle cx="150" cy="88" r="2.2" fill="#D47B4E"/>
         </svg>
       `,
-      comment: "<span class='ib'>将来の家族や</span><span class='ib'>暮らしを見据えて、</span><span class='ib'>「早めに正しい</span><span class='ib'>お金の情報を知って</span><span class='ib'>備えておきたい」と</span><span class='ib'>考えられる誠実なあなた。</span><br><span class='ib'>曖昧な不安を</span><span class='ib'>そのままにせず、</span><span class='ib'>疑問を一つ一つ</span><span class='ib'>クリアにしていくことで、</span><span class='ib'>確かな安心へと変えていける</span><span class='ib'>頼もしい堅実タイプです。</span>",
-      hint: "<span class='ib'>妊活から出産・</span><span class='ib'>子育てまでにかかる</span><span class='ib'>費用の全体像と、</span><span class='ib'>使える公的サポート</span><span class='ib'>（一時金や手当、</span><span class='ib'>急な入院時の保障など）を</span><span class='ib'>あわせて知っておくと、</span><span class='ib'>実際に準備しておきたい</span><span class='ib'>目標貯蓄額が見えて</span><span class='ib'>ぐっと安心できます。</span>",
-      bridgeCopy: "<span class='ib'>一つ一つ整理して</span><span class='ib'>安心したいあなたへ。</span><br><span class='ib'>妊活にまつわるお金の知識を、</span><span class='ib'>プロから分かりやすく</span><span class='ib'>学んでみませんか？</span>",
-      focusTitle: "<span class='ib'>堅実タイプのあなたに</span><span class='ib'>おすすめのポイント</span>",
-      focusText: "<span class='ib'>妊活〜子育ての</span><span class='ib'>費用目安や、</span><span class='ib'>急な入院など</span><span class='ib'>「もしも」の時に使える</span><span class='ib'>サポートまで、</span><span class='ib'>気になる資金計画のコツを</span><span class='ib'>根拠ある数字とともに</span><span class='ib'>分かりやすく学べます。</span>"
+      comment: "将来の家族や暮らしを見据えて、「早めに正しいお金の情報を知って備えておきたい」と考えられる誠実なあなた。<br>曖昧な不安をそのままにせず、疑問を一つ一つクリアにしていくことで、確かな安心へと変えていける頼もしい堅実タイプです。",
+      hint: "妊活から出産・子育てまでにかかる費用の全体像と、使える公的サポート（一時金や手当、急な入院時の保障など）をあわせて知っておくと、実際に準備しておきたい目標貯蓄額が見えてぐっと安心できます。",
+      bridgeCopy: "一つ一つ整理して安心したいあなたへ。<br>妊活にまつわるお金の知識を、プロから分かりやすく学んでみませんか？",
+      focusTitle: "堅実タイプのあなたにおすすめのポイント",
+      focusText: "妊活〜子育ての費用目安や、急な入院など「もしも」の時に使えるサポートまで、気になる資金計画のコツを根拠ある数字とともに分かりやすく学べます。"
     },
     B: {
       label: "TYPE B",
@@ -1923,11 +1921,11 @@
           <path d="M123 107.5H125C126.2 107.5 127 108.5 127 109.5C127 110.5 126.2 111.5 125 111.5H123" stroke="#8C5840" stroke-width="1.2"/>
         </svg>
       `,
-      comment: "<span class='ib'>おふたりの時間やキャリア、</span><span class='ib'>今の生活ペースも</span><span class='ib'>大切にしながら、</span><span class='ib'>無理なく将来のお金を</span><span class='ib'>整えたいあなた。</span><br><span class='ib'>我慢ばかりの</span><span class='ib'>貯蓄ではなく、</span><span class='ib'>今の暮らしの心地よさと</span><span class='ib'>将来の安心を</span><span class='ib'>上手に両立できる</span><span class='ib'>素敵なバランス感覚を</span><span class='ib'>持っています。</span>",
-      hint: "<span class='ib'>出産後の生活費や、</span><span class='ib'>育休・働き方の変化で</span><span class='ib'>おふたりの家計が</span><span class='ib'>どう変わるかを</span><span class='ib'>ざっくり知っておくと、</span><span class='ib'>今の暮らしも楽しみながら</span><span class='ib'>無理のないペースで</span><span class='ib'>将来を話し合えます。</span>",
-      bridgeCopy: "<span class='ib'>おふたりのペースを</span><span class='ib'>大切にしたいあなたへ。</span><br><span class='ib'>妊活や暮らしにまつわる知識を、</span><span class='ib'>プロから気軽に</span><span class='ib'>学んでみませんか？</span>",
-      focusTitle: "<span class='ib'>バランスタイプのあなたに</span><span class='ib'>おすすめのポイント</span>",
-      focusText: "<span class='ib'>育休や働き方の変化に</span><span class='ib'>合わせた、</span><span class='ib'>無理のない家計設計の</span><span class='ib'>コツがわかり、</span><span class='ib'>おふたりで将来を</span><span class='ib'>楽しく話すきっかけにも</span><span class='ib'>ぴったりです。</span>"
+      comment: "おふたりの時間やキャリア、今の生活ペースも大切にしながら、無理なく将来のお金を整えたいあなた。<br>我慢ばかりの貯蓄ではなく、今の暮らしの心地よさと将来の安心を上手に両立できる素敵なバランス感覚を持っています。",
+      hint: "出産後の生活費や、育休・働き方の変化でおふたりの家計がどう変わるかをざっくり知っておくと、今の暮らしも楽しみながら無理のないペースで将来を話し合えます。",
+      bridgeCopy: "おふたりのペースを大切にしたいあなたへ。<br>妊活や暮らしにまつわる知識を、プロから気軽に学んでみませんか？",
+      focusTitle: "バランスタイプのあなたにおすすめのポイント",
+      focusText: "育休や働き方の変化に合わせた、無理のない家計設計のコツがわかり、おふたりで将来を楽しく話すきっかけにもぴったりです。"
     },
     C: {
       label: "TYPE C",
@@ -1956,11 +1954,11 @@
           <path d="M148 42L149.5 45.5L153 47L149.5 48.5L148 52L146.5 48.5L143 47L146.5 45.5L148 42Z" fill="#F0BE65"/>
         </svg>
       `,
-      comment: "<span class='ib'>今のおふたりの毎日を</span><span class='ib'>大切にしながら、</span><span class='ib'>気負わず自然体で</span><span class='ib'>将来を考えられるあなた。</span><br><span class='ib'>「まだ具体的じゃないけれど、</span><span class='ib'>いざという時に困らないよう</span><span class='ib'>まずは基本から</span><span class='ib'>知っておこう」と</span><span class='ib'>一歩踏み出せる柔軟さは、</span><span class='ib'>これからのおふたりを支える</span><span class='ib'>心強い味方になります。</span>",
-      hint: "<span class='ib'>最初から難しいことを</span><span class='ib'>調べなくても大丈夫。</span><span class='ib'>まずは「どんな費用がかかり、</span><span class='ib'>どんな補助金や</span><span class='ib'>サポートがあるのか」の</span><span class='ib'>お金の基礎だけを気軽に</span><span class='ib'>知っておくことが、</span><span class='ib'>将来の心強い</span><span class='ib'>お守りになります。</span>",
-      bridgeCopy: "<span class='ib'>まずは基本から</span><span class='ib'>知りたいあなたへ。</span><br><span class='ib'>妊活にまつわるお金や制度を、</span><span class='ib'>プロから気楽に</span><span class='ib'>学んでみませんか？</span>",
-      focusTitle: "<span class='ib'>自然体タイプのあなたに</span><span class='ib'>おすすめのポイント</span>",
-      focusText: "<span class='ib'>専門用語をかみ砕いた</span><span class='ib'>初心者向けの</span><span class='ib'>分かりやすい内容なので、</span><span class='ib'>「何から知ればいいか</span><span class='ib'>わからない」という方でも</span><span class='ib'>お金の基礎から</span><span class='ib'>安心して気軽に聞けます。</span>"
+      comment: "今のおふたりの毎日を大切にしながら、気負わず自然体で将来を考えられるあなた。<br>「まだ具体的じゃないけれど、いざという時に困らないようまずは基本から知っておこう」と一歩踏み出せる柔軟さは、これからのおふたりを支える心強い味方になります。",
+      hint: "最初から難しいことを調べなくても大丈夫。まずは「どんな費用がかかり、どんな補助金やサポートがあるのか」のお金の基礎だけを気軽に知っておくことが、将来の心強いお守りになります。",
+      bridgeCopy: "まずは基本から知りたいあなたへ。<br>妊活にまつわるお金や制度を、プロから気楽に学んでみませんか？",
+      focusTitle: "自然体タイプのあなたにおすすめのポイント",
+      focusText: "専門用語をかみ砕いた初心者向けの分かりやすい内容なので、「何から知ればいいかわからない」という方でもお金の基礎から安心して気軽に聞けます。"
     }
   };
 
