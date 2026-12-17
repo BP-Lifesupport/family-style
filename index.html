@@ -680,6 +680,7 @@
     font-weight: 500;
     line-height: 1.68;
     flex: 1;
+    text-align: justify;
   }
 
   .answer-button > svg {
@@ -1273,18 +1274,6 @@
     50% { transform: translateY(-4px); }
   }
 
-/* 通常（PC・タブレット）は改行しない */
-.sp-only {
-  display: none;
-}
-
-/* スマホ幅（480px以下）のときだけ改行を有効にする */
-@media (max-width: 480px) {
-  .sp-only {
-    display: inline;
-  }
-}
-  
   @media (max-width: 480px) {
     .site-shell { padding: 24px 13px 42px; }
     .card-surface, .seminar-card { border-radius: 22px; padding: 26px 18px 24px; }
