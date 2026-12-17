@@ -1273,6 +1273,18 @@
     50% { transform: translateY(-4px); }
   }
 
+/* 通常（PC・タブレット）は改行しない */
+.sp-only {
+  display: none;
+}
+
+/* スマホ幅（480px以下）のときだけ改行を有効にする */
+@media (max-width: 480px) {
+  .sp-only {
+    display: inline;
+  }
+}
+  
   @media (max-width: 480px) {
     .site-shell { padding: 24px 13px 42px; }
     .card-surface, .seminar-card { border-radius: 22px; padding: 26px 18px 24px; }
@@ -1344,7 +1356,7 @@
     <header class="editorial-intro">
       <p class="intro-eyebrow">FAMILY &amp; FUTURE STYLE</p>
       <h1 class="page-title">
-        おふたりの未来と、<span class="ib"><span class="accent">家族とお金</span>の準備診断</span>
+        おふたりの未来と、<br><span class="ib"><span class="accent">家族とお金</span>の準備診断</span>
       </h1>
       <p class="lead">
         「いつか家族が増えたらいいな」と思ったら。<br>
@@ -1573,7 +1585,7 @@
           <div class="answers">
             <button class="answer-button" data-type="A" type="button">
               <span class="answer-key">A</span>
-              <span class="answer-copy">もし入院したらどのくらいの費用が必要で、<br>今の貯蓄や公的保障で賄えるのか確認しておきたい</span>
+              <span class="answer-copy">もし入院したらどのくらいの費用が必要で、今の貯蓄や公的保障で賄えるのか確認しておきたい</span>
               <i data-lucide="chevron-right"></i>
             </button>
             <button class="answer-button" data-type="B" type="button">
@@ -1664,7 +1676,7 @@
             おふたりの未来のお金について、今もらったら一番うれしいアドバイスはどれですか？
           </h2>
           <p class="question-subhint">
-            最後の質問です。直感でお選びください
+            最後の質問です。直感でお選びください。
           </p>
 
           <div class="answers">
@@ -1804,7 +1816,7 @@
             <i data-lucide="arrow-right"></i>
           </a>
           <p class="seminar-cta-note">
-            ※スマホから簡単1分／まずは情報収集だけのご参加も大歓迎です
+            ※スマホから簡単1分<br>まずは情報収集だけのご参加も大歓迎です
           </p>
         </div>
       </div>
@@ -1830,7 +1842,7 @@
     </section>
 
     <footer class="quiet-footer">
-      FAMILY &amp; FUTURE STYLE｜おふたりの未来に、納得できるお金の準備を。
+      FAMILY &amp; FUTURE STYLE<br>おふたりの未来に、納得できるお金の準備を。
     </footer>
   </main>
 </div>
