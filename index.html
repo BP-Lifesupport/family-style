@@ -698,6 +698,13 @@
   }
 
   /* ===== 診断結果カード ===== */
+  .result-top-nav {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    margin: -6px 0 8px;
+  }
+
   .result-header {
     text-align: center;
   }
@@ -1685,6 +1692,13 @@
           <div aria-hidden="true" class="card-watercolor-glow glow-top"></div>
           <div aria-hidden="true" class="card-watercolor-glow glow-bottom"></div>
 
+          <div class="result-top-nav">
+            <button class="back-step-btn" id="resultBackBtn" type="button">
+              <i data-lucide="chevron-left"></i>
+              <span>前へ</span>
+            </button>
+          </div>
+
           <div class="result-header">
             <span class="result-banner">あなたの診断結果</span>
             <p class="result-label" id="resultLabel">TYPE A</p>
@@ -2046,6 +2060,11 @@
       selectedAnswers.pop();
       showQuestion(currentStep - 1);
     }
+  });
+
+  document.getElementById("resultBackBtn").addEventListener("click", () => {
+    selectedAnswers.pop();
+    showQuestion(totalQuestions);
   });
 
   questionPanels.forEach((panel, index) => {
