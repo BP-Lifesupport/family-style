@@ -2,2269 +2,303 @@
 <html lang="ja">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#fcf9f5">
-<title>FAMILY &amp; FUTURE STYLE｜おふたりの未来と、家族とお金の準備診断</title>
-<script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f3f8f6">
+<title>ふたりのお金の積み木診断｜妊娠・出産・子育ての備え</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Shippori+Mincho:wght@400;500;600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Kiwi+Maru:wght@400;500&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --ink: #3c2f2b;
-    --ink-soft: #5c4b45;
-    --muted: #83716a;
-    --muted-light: #9e8d86;
-    --paper: #fcf9f5;
-    --card-bg: rgba(255, 253, 250, 0.92);
-    --apricot: #d67e56;
-    --apricot-deep: #bd633c;
-    --apricot-soft: #fbf0ea;
-    --champagne: #c89f6d;
-    --champagne-soft: #faf3e6;
-    --rose: #c27689;
-    --rose-deep: #a6596d;
-    --rose-soft: #faedf1;
-    --sage: #6a8765;
-    --sage-deep: #526e4d;
-    --sage-soft: #eef4ec;
-    --sky: #65899c;
-    --sky-soft: #ecf3f7;
-    --line-warm: rgba(198, 156, 124, 0.24);
-    --line-strong: rgba(198, 156, 124, 0.42);
-    --shadow-card: 0 24px 56px -14px rgba(102, 70, 52, 0.09), 0 6px 18px -4px rgba(102, 70, 52, 0.04);
-    --shadow-float: 0 14px 30px -6px rgba(189, 99, 60, 0.28);
-  }
-
-  * {
-    box-sizing: border-box;
-  }
-
-  html {
-    scroll-behavior: smooth;
-    -webkit-text-size-adjust: 100%;
-  }
-
-  body {
-    margin: 0;
-    width: 100%;
-    min-height: 100vh;
-    background-color: var(--paper);
-    color: var(--ink);
-    font-family: "Zen Kaku Gothic New", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
-    -webkit-font-smoothing: antialiased;
-    text-rendering: optimizeLegibility;
-    /* 日本語の不自然な改行を防ぐタイポグラフィ設定 */
-    word-break: normal;
-    line-break: strict;
-    overflow-wrap: break-word;
-  }
-
-  h1, h2, h3, .balance-text {
-    text-wrap: balance;
-    font-feature-settings: "palt" 1;
-  }
-
-  p, li, .pretty-text {
-    text-wrap: wrap;
-  }
-
-  /* 文節単位で改行位置を美しく制御するインラインブロック */
-  .ib {
-    display: inline-block;
-    max-width: 100%;
-  }
-
-  button, a {
-    font: inherit;
-    color: inherit;
-    -webkit-tap-highlight-color: transparent;
-  }
-
-  button:focus-visible, a:focus-visible {
-    outline: 2px solid rgba(214, 126, 86, 0.65);
-    outline-offset: 3px;
-  }
-
-  /* 上質な水彩紙のような背景レイヤー */
-  .site-shell {
-    width: 100%;
-    min-height: 100vh;
-    position: relative;
-    overflow-x: hidden;
-    padding: 36px 16px 56px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    background:
-      radial-gradient(ellipse 72% 46% at 10% 4%, rgba(246, 219, 198, 0.44), transparent 70%),
-      radial-gradient(ellipse 66% 48% at 92% 18%, rgba(245, 221, 228, 0.42), transparent 70%),
-      radial-gradient(ellipse 70% 50% at 12% 76%, rgba(246, 231, 203, 0.4), transparent 72%),
-      radial-gradient(ellipse 68% 48% at 90% 92%, rgba(223, 236, 226, 0.42), transparent 70%),
-      linear-gradient(180deg, #fdfbf8 0%, #faf5ef 52%, #fcf9f5 100%);
-  }
-
-  /* 微細な紙の質感オーバーレイ */
-  .paper-grain {
-    position: fixed;
-    inset: 0;
-    pointer-events: none;
-    z-index: 0;
-    opacity: 0.026;
-    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-  }
-
-  .ambient-wash {
-    position: absolute;
-    pointer-events: none;
-    z-index: 0;
-    filter: blur(46px);
-    opacity: 0.62;
-  }
-
-  .ambient-wash.w1 {
-    width: 340px;
-    height: 300px;
-    top: -80px;
-    left: -90px;
-    background: radial-gradient(circle, rgba(244, 202, 174, 0.55) 0%, transparent 72%);
-  }
-
-  .ambient-wash.w2 {
-    width: 360px;
-    height: 320px;
-    top: 26%;
-    right: -110px;
-    background: radial-gradient(circle, rgba(242, 206, 217, 0.52) 0%, transparent 72%);
-  }
-
-  .ambient-wash.w3 {
-    width: 360px;
-    height: 300px;
-    bottom: 2%;
-    left: -90px;
-    background: radial-gradient(circle, rgba(226, 237, 221, 0.58) 0%, transparent 72%);
-  }
-
-  .diagnosis-layout {
-    width: 100%;
-    max-width: 520px;
-    position: relative;
-    z-index: 1;
-    display: flex;
-    flex-direction: column;
-    flex: 1;
-  }
-
-  /* ===== エディトリアル・ヘッダー ===== */
-  .editorial-intro {
-    text-align: center;
-    padding: 4px 8px 0;
-    animation: rise 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
-  }
-
-  .intro-eyebrow {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    padding: 5px 18px;
-    border-radius: 999px;
-    background: rgba(255, 255, 255, 0.78);
-    border: 1px solid rgba(198, 156, 124, 0.32);
-    color: var(--apricot-deep);
-    font-family: "Cormorant Garamond", serif;
-    font-size: 0.78rem;
-    font-weight: 600;
-    letter-spacing: 0.24em;
-    margin: 0 0 14px;
-    box-shadow: 0 4px 14px rgba(154, 102, 74, 0.05);
-  }
-
-  .intro-eyebrow::before,
-  .intro-eyebrow::after {
-    content: "";
-    width: 4px;
-    height: 4px;
-    border-radius: 50%;
-    background: var(--champagne);
-    opacity: 0.75;
-  }
-
-  .page-title {
-    margin: 0;
-    color: var(--ink);
-    font-family: "Shippori Mincho", serif;
-    font-size: clamp(1.38rem, 5.2vw, 1.78rem);
-    font-weight: 600;
-    letter-spacing: 0.04em;
-    line-height: 1.56;
-  }
-
-  .page-title .accent {
-    color: var(--apricot-deep);
-    position: relative;
-    display: inline-block;
-  }
-
-  .page-title .accent::after {
-    content: "";
-    position: absolute;
-    left: -2px;
-    right: -2px;
-    bottom: 2px;
-    height: 7px;
-    border-radius: 4px;
-    background: linear-gradient(90deg, rgba(242, 194, 165, 0.58), rgba(244, 213, 174, 0.58));
-    z-index: -1;
-  }
-
-  .lead {
-    margin: 12px auto 0;
-    color: var(--muted);
-    font-size: 0.84rem;
-    font-weight: 400;
-    line-height: 1.9;
-    letter-spacing: 0.02em;
-  }
-
-  /* ===== プログレス＆戻るバー ===== */
-  .nav-progress-bar {
-    display: none;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
-    margin: 22px 4px 16px;
-    padding: 0 2px;
-    animation: rise 0.45s ease both;
-  }
-
-  .nav-progress-bar.visible {
-    display: flex;
-  }
-
-  .back-step-btn {
-    display: inline-flex;
-    align-items: center;
-    gap: 4px;
-    border: 0;
-    background: rgba(255, 255, 255, 0.65);
-    border: 1px solid rgba(198, 156, 124, 0.25);
-    color: var(--ink-soft);
-    font-size: 0.76rem;
-    font-weight: 500;
-    padding: 5px 12px 5px 8px;
-    border-radius: 999px;
-    cursor: pointer;
-    transition: all 0.2s ease;
-    flex-shrink: 0;
-  }
-
-  .back-step-btn:hover {
-    color: var(--apricot-deep);
-    background: #fff;
-    border-color: var(--line-strong);
-  }
-
-  .back-step-btn svg {
-    width: 14px;
-    height: 14px;
-  }
-
-  .progress-track-wrap {
-    flex: 1;
-    max-width: 220px;
-    display: flex;
-    align-items: center;
-    gap: 7px;
-  }
-
-  .progress-segment {
-    flex: 1;
-    height: 4px;
-    border-radius: 999px;
-    background: rgba(198, 156, 124, 0.2);
-    overflow: hidden;
-    position: relative;
-    transition: background 0.3s ease, transform 0.3s ease;
-  }
-
-  .progress-segment.done {
-    background: rgba(214, 126, 86, 0.58);
-  }
-
-  .progress-segment.active {
-    background: linear-gradient(90deg, var(--apricot), var(--champagne));
-    transform: scaleY(1.25);
-  }
-
-  .step-counter {
-    font-family: "Cormorant Garamond", serif;
-    font-size: 0.9rem;
-    font-weight: 600;
-    letter-spacing: 0.14em;
-    color: var(--apricot-deep);
-    min-width: 54px;
-    text-align: right;
-    flex-shrink: 0;
-  }
-
-  /* ===== ステージ＆レタープレス風カード共通 ===== */
-  .stage {
-    position: relative;
-    margin-top: 22px;
-  }
-
-  .nav-progress-bar.visible + .stage {
-    margin-top: 0;
-  }
-
-  .panel {
-    display: none;
-    width: 100%;
-  }
-
-  .panel.active {
-    display: block;
-    animation: panel-in 0.46s cubic-bezier(0.22, 1, 0.36, 1) both;
-  }
-
-  .card-surface {
-    border: 1px solid var(--line-warm);
-    border-radius: 26px;
-    padding: 34px 28px 32px;
-    background: var(--card-bg);
-    backdrop-filter: blur(12px);
-    box-shadow: var(--shadow-card);
-    position: relative;
-    overflow: hidden;
-    isolation: isolate;
-  }
-
-  /* レタープレス招待状のような繊細な内側フレーム */
-  .card-surface::before {
-    content: "";
-    position: absolute;
-    inset: 7px;
-    border-radius: 20px;
-    border: 1px solid rgba(200, 159, 109, 0.14);
-    pointer-events: none;
-    z-index: 2;
-  }
-
-  .card-watercolor-glow {
-    position: absolute;
-    pointer-events: none;
-    z-index: 0;
-    filter: blur(32px);
-  }
-
-  .glow-top {
-    width: 220px;
-    height: 170px;
-    top: -75px;
-    right: -55px;
-    background: radial-gradient(circle, rgba(246, 206, 182, 0.45) 0%, rgba(247, 218, 226, 0.2) 60%, transparent 80%);
-  }
-
-  .glow-bottom {
-    width: 230px;
-    height: 170px;
-    bottom: -75px;
-    left: -55px;
-    background: radial-gradient(circle, rgba(246, 225, 192, 0.42) 0%, rgba(222, 236, 224, 0.24) 60%, transparent 80%);
-  }
-
-  .card-surface > *:not(.card-watercolor-glow) {
-    position: relative;
-    z-index: 1;
-  }
-
-  /* ===== スタート画面 ===== */
-  .start-card {
-    text-align: center;
-    padding: 34px 26px 34px;
-  }
-
-  .start-hero-illustration {
-    width: 224px;
-    height: 156px;
-    margin: 0 auto 14px;
-    display: grid;
-    place-items: center;
-    animation: float-gentle 5.5s ease-in-out infinite;
-  }
-
-  .start-hero-illustration svg {
-    width: 214px;
-    height: 148px;
-    overflow: visible;
-  }
-
-  .pill-badges {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 8px;
-    margin-bottom: 18px;
-  }
-
-  .pill-badge {
-    display: inline-flex;
-    align-items: center;
-    gap: 5px;
-    padding: 5px 13px;
-    border-radius: 999px;
-    background: rgba(251, 240, 234, 0.85);
-    border: 1px solid rgba(214, 126, 86, 0.22);
-    color: var(--apricot-deep);
-    font-size: 0.73rem;
-    font-weight: 700;
-    letter-spacing: 0.02em;
-    white-space: nowrap;
-  }
-
-  .pill-badge svg {
-    width: 13px;
-    height: 13px;
-    stroke-width: 2;
-  }
-
-  .start-catch {
-    font-family: "Shippori Mincho", serif;
-    font-size: clamp(1.06rem, 4.1vw, 1.22rem);
-    font-weight: 600;
-    line-height: 1.72;
-    margin: 0 0 12px;
-    color: var(--ink);
-    letter-spacing: 0.03em;
-  }
-
-  .start-description {
-    max-width: 410px;
-    margin: 0 auto;
-    color: var(--ink-soft);
-    font-size: 0.84rem;
-    line-height: 1.95;
-  }
-
-  .check-preview {
-    margin: 22px auto 0;
-    padding: 16px 20px;
-    border-radius: 18px;
-    background: linear-gradient(180deg, rgba(253, 248, 243, 0.92), rgba(250, 244, 237, 0.82));
-    border: 1px solid rgba(198, 156, 124, 0.28);
-    text-align: center;
-    max-width: 420px;
-  }
-
-  .check-preview-title {
-    margin: 0 0 10px;
-    font-family: "Shippori Mincho", serif;
-    font-size: 0.78rem;
-    font-weight: 600;
-    color: var(--apricot-deep);
-    letter-spacing: 0.08em;
-    text-align: center;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-  }
-
-  .check-preview-title::before,
-  .check-preview-title::after {
-    content: "";
-    width: 18px;
-    height: 1px;
-    background: rgba(198, 156, 124, 0.45);
-  }
-
-  .check-preview-list {
-    margin: 0;
-    padding: 0;
-    list-style: none;
-    display: grid;
-    gap: 8px;
-    font-size: 0.79rem;
-    color: var(--ink-soft);
-    line-height: 1.65;
-  }
-
-  .check-preview-list li {
-    display: block;
-    text-align: center;
-  }
-
-  .check-preview-list li::before {
-    content: "✦";
-    color: var(--champagne);
-    font-size: 0.68rem;
-    margin-right: 6px;
-    vertical-align: 1px;
-  }
-
-  .primary-action-btn {
-    margin: 26px auto 0;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    width: 100%;
-    max-width: 320px;
-    border: 0;
-    border-radius: 999px;
-    padding: 16px 28px;
-    background: linear-gradient(135deg, #db845c 0%, #c46843 54%, #ba6a7f 100%);
-    color: #fff;
-    font-size: 0.92rem;
-    font-weight: 700;
-    letter-spacing: 0.05em;
-    cursor: pointer;
-    box-shadow: var(--shadow-float), inset 0 1px 0 rgba(255, 255, 255, 0.28);
-    transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.24s ease, filter 0.24s ease;
-    white-space: nowrap;
-  }
-
-  .primary-action-btn:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 18px 34px -6px rgba(189, 99, 60, 0.38), inset 0 1px 0 rgba(255, 255, 255, 0.35);
-    filter: brightness(1.03);
-  }
-
-  .primary-action-btn svg {
-    width: 17px;
-    height: 17px;
-    transition: transform 0.22s ease;
-  }
-
-  .primary-action-btn:hover svg {
-    transform: translateX(3px);
-  }
-
-  .privacy-note {
-    margin: 12px 0 0;
-    font-size: 0.72rem;
-    color: var(--muted-light);
-    letter-spacing: 0.02em;
-  }
-
-  /* ===== 設問カード ===== */
-  .question-top-visual {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    margin-bottom: 14px;
-  }
-
-  .question-scene-badge {
-    width: 88px;
-    height: 76px;
-    margin-bottom: 6px;
-    display: grid;
-    place-items: center;
-  }
-
-  .question-scene-badge svg {
-    width: 84px;
-    height: 72px;
-    overflow: visible;
-  }
-
-  .question-kicker {
-    margin: 0 0 6px;
-    color: var(--champagne);
-    font-family: "Cormorant Garamond", serif;
-    font-size: 0.82rem;
-    font-weight: 700;
-    letter-spacing: 0.24em;
-  }
-
-  .question-theme-tag {
-    display: inline-block;
-    padding: 4px 14px;
-    border-radius: 999px;
-    background: var(--apricot-soft);
-    border: 1px solid rgba(214, 126, 86, 0.18);
-    color: var(--apricot-deep);
-    font-size: 0.73rem;
-    font-weight: 700;
-    letter-spacing: 0.05em;
-    white-space: nowrap;
-  }
-
-  .question-heading {
-    margin: 8px 0 8px;
-    color: var(--ink);
-    font-family: "Shippori Mincho", serif;
-    font-size: clamp(1.03rem, 4vw, 1.15rem);
-    font-weight: 600;
-    line-height: 1.74;
-    text-align: center;
-    letter-spacing: 0.02em;
-  }
-
-  .question-subhint {
-    margin: 0;
-    text-align: center;
-    font-size: 0.76rem;
-    color: var(--muted);
-    line-height: 1.65;
-  }
-
-  .answers {
-    display: grid;
-    gap: 12px;
-    margin-top: 22px;
-  }
-
-  .answer-button {
-    width: 100%;
-    min-height: 68px;
-    border: 1px solid rgba(202, 162, 134, 0.34);
-    border-radius: 18px;
-    display: flex;
-    align-items: center;
-    text-align: left;
-    gap: 14px;
-    padding: 15px 16px;
-    background: rgba(255, 255, 255, 0.9);
-    box-shadow: 0 4px 14px rgba(140, 96, 70, 0.04);
-    cursor: pointer;
-    transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
-  }
-
-  .answer-button:hover {
-    transform: translateY(-2px);
-    border-color: var(--apricot);
-    background: #fffaf6;
-    box-shadow: 0 10px 24px -6px rgba(189, 99, 60, 0.14);
-  }
-
-  .answer-key {
-    flex: 0 0 34px;
-    width: 34px;
-    height: 34px;
-    display: grid;
-    place-items: center;
-    border-radius: 50%;
-    background: var(--champagne-soft);
-    border: 1px solid rgba(200, 159, 109, 0.35);
-    color: #9e7339;
-    font-family: "Cormorant Garamond", serif;
-    font-size: 0.96rem;
-    font-weight: 700;
-    transition: all 0.2s ease;
-  }
-
-  .answer-button:nth-child(2) .answer-key {
-    background: var(--rose-soft);
-    border-color: rgba(194, 118, 137, 0.32);
-    color: var(--rose-deep);
-  }
-
-  .answer-button:nth-child(3) .answer-key {
-    background: var(--sage-soft);
-    border-color: rgba(106, 135, 101, 0.32);
-    color: var(--sage-deep);
-  }
-
-  .answer-button:hover .answer-key {
-    background: var(--apricot);
-    border-color: var(--apricot);
-    color: #fff;
-  }
-
-  .answer-copy {
-    color: var(--ink);
-    font-size: 0.85rem;
-    font-weight: 500;
-    line-height: 1.68;
-    flex: 1;
-    text-align: justify;
-  }
-
-  .answer-button > svg {
-    width: 16px;
-    height: 16px;
-    color: #c2a596;
-    flex-shrink: 0;
-    transition: transform 0.2s ease, color 0.2s ease;
-  }
-
-  .answer-button:hover > svg {
-    transform: translateX(3px);
-    color: var(--apricot-deep);
-  }
-
-  /* ===== 診断結果カード ===== */
-  .result-top-nav {
-    display: flex;
-    align-items: center;
-    justify-content: flex-start;
-    margin: -6px 0 8px;
-  }
-
-  .result-header {
-    text-align: center;
-  }
-
-  .result-banner {
-    display: inline-flex;
-    align-items: center;
-    gap: 6px;
-    padding: 5px 16px;
-    border-radius: 999px;
-    font-size: 0.72rem;
-    font-weight: 700;
-    letter-spacing: 0.08em;
-    margin: 0 0 10px;
-  }
-
-  .result-label {
-    margin: 0;
-    font-family: "Cormorant Garamond", serif;
-    font-size: 0.86rem;
-    font-weight: 700;
-    letter-spacing: 0.24em;
-  }
-
-  .result-heading {
-    margin: 8px 0 4px;
-    color: var(--ink);
-    font-family: "Shippori Mincho", serif;
-    font-size: clamp(1.06rem, 4.3vw, 1.34rem);
-    font-weight: 600;
-    line-height: 1.5;
-    letter-spacing: 0.01em;
-  }
-
-  .result-illustration-wrap {
-    width: 214px;
-    height: 152px;
-    margin: 14px auto 14px;
-    display: grid;
-    place-items: center;
-  }
-
-  .result-illustration-wrap svg {
-    width: 206px;
-    height: 146px;
-    overflow: visible;
-  }
-
-  .ornament-divider {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    margin: 4px auto 16px;
-    color: var(--champagne);
-    opacity: 0.7;
-  }
-
-  .ornament-divider::before,
-  .ornament-divider::after {
-    content: "";
-    width: 44px;
-    height: 1px;
-    background: linear-gradient(90deg, transparent, rgba(198, 156, 124, 0.55), transparent);
-  }
-
-  .ornament-divider span {
-    font-size: 0.65rem;
-  }
-
-  .type-comment {
-    margin: 0;
-    color: var(--ink-soft);
-    font-size: 0.86rem;
-    line-height: 1.98;
-    text-align: justify;
-    padding: 0 4px;
-  }
-
-  .prepare-point-box {
-    margin-top: 22px;
-    padding: 18px 20px;
-    border-radius: 18px;
-    text-align: left;
-    background: #fdf7f2;
-    border: 1px solid rgba(214, 126, 86, 0.22);
-  }
-
-  .result-sub-title {
-    display: flex;
-    align-items: center;
-    gap: 7px;
-    font-size: 0.86rem;
-    font-weight: 600;
-    color: var(--apricot-deep);
-    margin: 0 0 8px;
-    font-family: "Shippori Mincho", serif;
-    line-height: 1.5;
-  }
-
-  .result-sub-title svg {
-    width: 17px;
-    height: 17px;
-    flex-shrink: 0;
-  }
-
-  .prepare-point-text {
-    margin: 0;
-    font-size: 0.82rem;
-    line-height: 1.92;
-    color: var(--ink-soft);
-    text-align: justify;
-  }
-
-  .disclaimer {
-    margin: 16px 0 0;
-    font-size: 0.69rem;
-    line-height: 1.72;
-    color: var(--muted-light);
-    text-align: left;
-  }
-
-  /* タイプ別テーマカラー */
-  .result-card[data-theme="A"] .result-banner { background: var(--champagne-soft); color: #9a6c28; border: 1px solid rgba(200, 159, 109, 0.3); }
-  .result-card[data-theme="A"] .result-label { color: #a4732c; }
-  .result-card[data-theme="A"] .prepare-point-box { background: linear-gradient(180deg, #fdf9f0, #faf4e6); border-color: rgba(200, 159, 109, 0.32); }
-  .result-card[data-theme="A"] .result-sub-title { color: #9a6c28; }
-
-  .result-card[data-theme="B"] .result-banner { background: var(--rose-soft); color: var(--rose-deep); border: 1px solid rgba(194, 118, 137, 0.28); }
-  .result-card[data-theme="B"] .result-label { color: var(--rose-deep); }
-  .result-card[data-theme="B"] .prepare-point-box { background: linear-gradient(180deg, #fdf5f7, #faedf1); border-color: rgba(194, 118, 137, 0.28); }
-  .result-card[data-theme="B"] .result-sub-title { color: var(--rose-deep); }
-
-  .result-card[data-theme="C"] .result-banner { background: var(--sage-soft); color: var(--sage-deep); border: 1px solid rgba(106, 135, 101, 0.28); }
-  .result-card[data-theme="C"] .result-label { color: var(--sage-deep); }
-  .result-card[data-theme="C"] .prepare-point-box { background: linear-gradient(180deg, #f5f9f4, #eef4ec); border-color: rgba(106, 135, 101, 0.28); }
-  .result-card[data-theme="C"] .result-sub-title { color: var(--sage-deep); }
-
-  /* ===== セミナー案内セクション ===== */
-  .seminar-section {
-    display: none;
-    margin-top: 20px;
-  }
-
-  .seminar-section.visible {
-    display: block;
-    animation: panel-in 0.52s 0.08s cubic-bezier(0.22, 1, 0.36, 1) both;
-  }
-
-  .bridge-ribbon {
-    text-align: center;
-    margin: 0 auto 16px;
-    padding: 0 6px;
-  }
-
-  .bridge-connector {
-    width: 1px;
-    height: 24px;
-    background: linear-gradient(180deg, rgba(198, 156, 124, 0.2), rgba(214, 126, 86, 0.75));
-    margin: 0 auto 10px;
-  }
-
-  .bridge-bubble {
-    display: inline-block;
-    max-width: 460px;
-    padding: 12px 20px;
-    border-radius: 20px;
-    background: rgba(255, 255, 255, 0.95);
-    border: 1px solid rgba(214, 126, 86, 0.32);
-    box-shadow: 0 8px 22px -6px rgba(154, 102, 74, 0.1);
-    font-size: 0.81rem;
-    font-weight: 700;
-    color: var(--apricot-deep);
-    line-height: 1.75;
-  }
-
-  /* ===== 安心・信頼感セクション（同系色で馴染む温かなイエローオレンジの帯デザイン） ===== */
-  .trust-band {
-    margin: 8px 0 22px;
-    padding: 24px 20px 20px;
-    background:
-      radial-gradient(ellipse 80% 60% at 88% 12%, rgba(255, 255, 255, 0.6), transparent 65%),
-      linear-gradient(155deg, #fdf3e1 0%, #faebd0 58%, #fbeee2 100%);
-    border-top: 1.5px solid rgba(214, 146, 72, 0.44);
-    border-bottom: 1.5px solid rgba(214, 146, 72, 0.44);
-    border-radius: 16px;
-    text-align: center;
-    position: relative;
-    color: var(--ink);
-    box-shadow: 0 12px 28px -14px rgba(189, 118, 52, 0.14);
-  }
-
-  .trust-bridge-copy {
-    margin: 0 0 12px;
-    font-family: "Shippori Mincho", serif;
-    font-size: 0.84rem;
-    font-weight: 500;
-    color: #b46525;
-    line-height: 1.72;
-    letter-spacing: 0.02em;
-  }
-
-  .trust-bridge-copy strong {
-    font-weight: 700;
-    color: #9e4f12;
-  }
-
-  .trust-eyebrow {
-    display: inline-flex;
-    align-items: center;
-    gap: 5px;
-    padding: 3px 13px;
-    border-radius: 999px;
-    background: rgba(255, 255, 255, 0.9);
-    border: 1px solid rgba(214, 146, 72, 0.42);
-    color: #a85e20;
-    font-size: 0.69rem;
-    font-weight: 700;
-    letter-spacing: 0.07em;
-    margin: 0 0 10px;
-  }
-
-  .trust-eyebrow svg {
-    width: 12px;
-    height: 12px;
-    flex-shrink: 0;
-  }
-
-  .trust-heading {
-    margin: 0 0 8px;
-    font-family: "Shippori Mincho", serif;
-    font-size: clamp(1.04rem, 4.1vw, 1.2rem);
-    font-weight: 600;
-    line-height: 1.56;
-    color: var(--ink);
-    letter-spacing: 0.02em;
-  }
-
-  .trust-heading .accent {
-    color: #b46525;
-    background: linear-gradient(transparent 70%, rgba(247, 206, 134, 0.62) 70%);
-    padding: 0 2px;
-  }
-
-  .trust-lead {
-    margin: 0 auto 14px;
-    max-width: 420px;
-    font-size: 0.78rem;
-    line-height: 1.82;
-    color: var(--ink-soft);
-  }
-
-  .trust-lead strong {
-    color: #a45b1d;
-    font-weight: 700;
-  }
-
-  /* コンパクトな横並び2列アイコン */
-  .trust-pillars {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 12px 22px;
-    margin: 0 auto;
-    max-width: 420px;
-    padding-top: 12px;
-    border-top: 1px dashed rgba(214, 146, 72, 0.4);
-  }
-
-  .trust-pillar {
-    display: inline-flex;
-    flex-direction: row;
-    align-items: center;
-    text-align: left;
-    gap: 8px;
-  }
-
-  .trust-pillar-icon {
-    flex: 0 0 30px;
-    width: 30px;
-    height: 30px;
-    border-radius: 50%;
-    display: grid;
-    place-items: center;
-    background: #ffffff;
-    border: 1px solid rgba(214, 146, 72, 0.38);
-    color: #c27128;
-    box-shadow: 0 3px 8px rgba(189, 118, 52, 0.1);
-  }
-
-  .trust-pillar-icon.t2 { color: #c27128; border-color: rgba(214, 146, 72, 0.42); }
-  .trust-pillar-icon.t3 { color: #9c6a24; border-color: rgba(200, 159, 109, 0.45); }
-
-  .trust-pillar-icon svg {
-    width: 14px;
-    height: 14px;
-  }
-
-  .trust-pillar-text {
-    display: flex;
-    flex-direction: column;
-    line-height: 1.25;
-  }
-
-  .trust-pillar strong {
-    font-family: "Shippori Mincho", serif;
-    font-size: 0.74rem;
-    font-weight: 600;
-    color: var(--ink);
-    line-height: 1.3;
-  }
-
-  .trust-pillar span {
-    font-size: 0.64rem;
-    color: var(--muted);
-    line-height: 1.3;
-    margin-top: 1px;
-  }
-
-  .seminar-card {
-    border-radius: 26px;
-    padding: 30px 24px 28px;
-    background: rgba(255, 254, 251, 0.95);
-    border: 1px solid var(--line-warm);
-    box-shadow: var(--shadow-card);
-    position: relative;
-    overflow: hidden;
-    isolation: isolate;
-  }
-
-  .seminar-card::before {
-    content: "";
-    position: absolute;
-    inset: 7px;
-    border-radius: 20px;
-    border: 1px solid rgba(200, 159, 109, 0.14);
-    pointer-events: none;
-    z-index: 2;
-  }
-
-  .seminar-card > *:not(.card-watercolor-glow) {
-    position: relative;
-    z-index: 1;
-  }
-
-  .seminar-header {
-    text-align: center;
-  }
-
-  .seminar-kicker-row {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 7px;
-    flex-wrap: wrap;
-    margin-bottom: 11px;
-  }
-
-  .seminar-tag-free {
-    display: inline-flex;
-    align-items: center;
-    gap: 4px;
-    padding: 4px 13px;
-    border-radius: 999px;
-    background: linear-gradient(135deg, #db845c, #c46843);
-    color: #fff;
-    font-size: 0.71rem;
-    font-weight: 700;
-    letter-spacing: 0.04em;
-    white-space: nowrap;
-  }
-
-  .seminar-tag-fp {
-    display: inline-block;
-    padding: 4px 13px;
-    border-radius: 999px;
-    background: var(--champagne-soft);
-    border: 1px solid rgba(200, 159, 109, 0.3);
-    color: #966927;
-    font-size: 0.71rem;
-    font-weight: 700;
-    white-space: nowrap;
-  }
-
-  .seminar-title {
-    font-family: "Shippori Mincho", serif;
-    font-size: clamp(1.12rem, 4.4vw, 1.3rem);
-    font-weight: 600;
-    line-height: 1.62;
-    margin: 4px 0 10px;
-    color: var(--ink);
-  }
-
-  .seminar-title .hl {
-    color: var(--apricot-deep);
-    background: linear-gradient(transparent 68%, rgba(244, 206, 182, 0.65) 68%);
-    padding: 0 2px;
-  }
-
-  .seminar-lead {
-    margin: 10px auto 0;
-    max-width: 420px;
-    font-size: 0.81rem;
-    line-height: 1.86;
-    color: var(--muted);
-  }
-
-  .personal-focus-box {
-    margin: 18px 0 18px;
-    padding: 14px 16px;
-    border-radius: 16px;
-    background: linear-gradient(90deg, #fdf6f0, #fcf9f5);
-    border: 1px solid rgba(214, 126, 86, 0.2);
-    border-left: 3.5px solid var(--apricot);
-    text-align: left;
-  }
-
-  .personal-focus-label {
-    margin: 0 0 5px;
-    font-size: 0.74rem;
-    font-weight: 700;
-    color: var(--apricot-deep);
-    display: flex;
-    align-items: center;
-    gap: 5px;
-    line-height: 1.5;
-  }
-
-  .personal-focus-label svg {
-    width: 14px;
-    height: 14px;
-    flex-shrink: 0;
-  }
-
-  .personal-focus-text {
-    margin: 0;
-    font-size: 0.79rem;
-    line-height: 1.78;
-    color: var(--ink-soft);
-    text-align: justify;
-  }
-
-  .curriculum-heading {
-    text-align: center;
-    font-family: "Shippori Mincho", serif;
-    font-size: 0.94rem;
-    font-weight: 600;
-    color: var(--ink);
-    margin: 20px 0 12px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-  }
-
-  .curriculum-heading::before,
-  .curriculum-heading::after {
-    content: "";
-    height: 1px;
-    width: 28px;
-    background: rgba(198, 156, 124, 0.42);
-  }
-
-  .curriculum-grid {
-    display: grid;
-    gap: 2px;
-    margin: 0 -10px;
-  }
-
-  .curriculum-card {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 6px;
-    padding: 10px 0;
-    border-radius: 0;
-    background: transparent;
-    border: 0;
-    border-bottom: 1px dashed rgba(206, 170, 146, 0.32);
-    box-shadow: none;
-    text-align: center;
-  }
-
-  .curriculum-card:last-child {
-    border-bottom: 0;
-  }
-
-  .curriculum-icon {
-    flex: 0 0 18px;
-    width: 18px;
-    height: 18px;
-    border-radius: 0;
-    display: grid;
-    place-items: center;
-    background: transparent;
-  }
-
-  .curriculum-icon svg {
-    width: 16px;
-    height: 16px;
-    stroke-width: 2;
-  }
-
-  .curriculum-icon.c1 { color: var(--apricot-deep); }
-  .curriculum-icon.c2 { color: var(--rose-deep); }
-  .curriculum-icon.c2 svg { transform: scaleX(-1); }
-  .curriculum-icon.c3 { color: var(--sky); }
-
-  .curriculum-body {
-    flex: 0 1 auto;
-    min-width: 0;
-  }
-
-  .curriculum-body strong {
-    display: block;
-    font-family: "Zen Kaku Gothic New", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
-    font-size: clamp(0.76rem, 3.45vw, 0.88rem);
-    font-weight: 700;
-    letter-spacing: -0.02em;
-    color: var(--ink);
-    margin-bottom: 0;
-    line-height: 1.45;
-    white-space: nowrap;
-  }
-
-  .curriculum-body p {
-    margin: 0;
-    font-size: 0.76rem;
-    color: var(--muted);
-    line-height: 1.72;
-    text-align: justify;
-  }
-
-  .easy-join-chips {
-    margin-top: 16px;
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 7px;
-  }
-
-  .join-chip {
-    display: inline-flex;
-    align-items: center;
-    gap: 5px;
-    padding: 5px 12px;
-    border-radius: 999px;
-    background: #faf6f2;
-    border: 1px solid rgba(206, 170, 146, 0.3);
-    font-size: 0.72rem;
-    color: var(--ink-soft);
-    font-weight: 500;
-    white-space: nowrap;
-  }
-
-  .join-chip svg {
-    width: 12px;
-    height: 12px;
-    color: var(--apricot-deep);
-    flex-shrink: 0;
-  }
-
-  .cta-action-area {
-    margin-top: 20px;
-    text-align: center;
-  }
-
-  .seminar-cta-button {
-    display: flex;
-    width: 100%;
-    min-height: 58px;
-    padding: 15px 22px;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    border-radius: 999px;
-    background: linear-gradient(135deg, #db845c 0%, #c46843 54%, #ba6a7f 100%);
-    color: #fff;
-    font-weight: 700;
-    font-size: 0.9rem;
-    letter-spacing: 0.04em;
-    text-decoration: none;
-    box-shadow: var(--shadow-float), inset 0 1px 0 rgba(255, 255, 255, 0.28);
-    transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.24s ease, filter 0.24s ease;
-  }
-
-  .seminar-cta-button:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 18px 34px -6px rgba(189, 99, 60, 0.38), inset 0 1px 0 rgba(255, 255, 255, 0.35);
-    filter: brightness(1.03);
-  }
-
-  .seminar-cta-button svg {
-    width: 18px;
-    height: 18px;
-    flex-shrink: 0;
-    transition: transform 0.22s ease;
-  }
-
-  .seminar-cta-button:hover svg {
-    transform: translateX(3px);
-  }
-
-  .seminar-cta-note {
-    margin: 10px 0 0;
-    color: var(--muted);
-    font-size: 0.72rem;
-    line-height: 1.65;
-  }
-
-  /* ===== 個別相談案内エリア（セミナー枠内下部・枠なし統合） ===== */
-  .consult-inline {
-    margin-top: 22px;
-    padding-top: 20px;
-    border-top: 1px dashed rgba(198, 156, 124, 0.4);
-    text-align: center;
-  }
-
-  .consult-lead {
-    margin: 0 auto 12px;
-    font-size: 0.79rem;
-    line-height: 1.8;
-    color: var(--ink-soft);
-  }
-
-  .consult-cta-button {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-    width: 100%;
-    max-width: 320px;
-    min-height: 48px;
-    padding: 12px 22px;
-    border-radius: 999px;
-    background: linear-gradient(135deg, #fdf0e8 0%, #fae6df 100%);
-    border: 1.5px solid rgba(214, 126, 86, 0.55);
-    color: var(--apricot-deep);
-    font-size: 0.85rem;
-    font-weight: 700;
-    letter-spacing: 0.04em;
-    text-decoration: none;
-    box-shadow: 0 6px 16px -6px rgba(189, 99, 60, 0.2);
-    transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), background 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
-  }
-
-  .consult-cta-button:hover {
-    transform: translateY(-2px);
-    background: linear-gradient(135deg, #fbe6d8 0%, #f6d9d0 100%);
-    box-shadow: 0 10px 22px -6px rgba(189, 99, 60, 0.28);
-  }
-
-  .consult-cta-button svg {
-    width: 16px;
-    height: 16px;
-    flex-shrink: 0;
-    transition: transform 0.2s ease;
-  }
-
-  .consult-cta-button:hover svg {
-    transform: translateX(3px);
-  }
-
-  .retry-wrap {
-    margin-top: 18px;
-    text-align: center;
-  }
-
-  .retry-button {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 6px;
-    border: 1px solid rgba(198, 156, 124, 0.38);
-    background: rgba(255, 255, 255, 0.85);
-    color: var(--ink-soft);
-    border-radius: 999px;
-    padding: 10px 24px;
-    font-size: 0.78rem;
-    font-weight: 500;
-    cursor: pointer;
-    transition: all 0.2s ease;
-  }
-
-  .retry-button:hover {
-    background: #fff;
-    border-color: var(--apricot);
-    color: var(--apricot-deep);
-    transform: translateY(-1px);
-  }
-
-  .retry-button svg {
-    width: 14px;
-    height: 14px;
-  }
-
-  .quiet-footer {
-    text-align: center;
-    color: var(--muted-light);
-    font-size: 0.72rem;
-    padding-top: 30px;
-    line-height: 1.8;
-    letter-spacing: 0.03em;
-  }
-
-  @keyframes rise {
-    from { opacity: 0; transform: translateY(10px); }
-    to { opacity: 1; transform: translateY(0); }
-  }
-
-  @keyframes panel-in {
-    from { opacity: 0; transform: translateY(10px) scale(0.99); }
-    to { opacity: 1; transform: translateY(0) scale(1); }
-  }
-
-  @keyframes float-gentle {
-    0%, 100% { transform: translateY(0); }
-    50% { transform: translateY(-4px); }
-  }
-
-  @media (max-width: 480px) {
-    .site-shell { padding: 24px 13px 42px; }
-    .card-surface, .seminar-card { border-radius: 22px; padding: 26px 18px 24px; }
-    .card-surface::before, .seminar-card::before { inset: 5px; border-radius: 17px; }
-    .trust-band { padding: 22px 14px 20px; }
-    .trust-pillars { gap: 6px; }
-    .trust-pillar strong { font-size: 0.7rem; }
-    .check-preview { padding: 14px 15px; }
-    .answer-button { border-radius: 16px; padding: 13px 14px; gap: 11px; }
-    .answer-copy { font-size: 0.82rem; }
-    .result-heading { font-size: clamp(0.9rem, 3.85vw, 1.12rem); }
-    .curriculum-grid { margin: 0 -8px; }
-    .curriculum-card { padding: 10px 0; }
-    .seminar-cta-button { font-size: 0.86rem; padding: 14px 18px; }
-  }
-
-  @media (prefers-reduced-motion: reduce) {
-    *, *::before, *::after {
-      scroll-behavior: auto !important;
-      animation: none !important;
-      transition: none !important;
-    }
-  }
+:root{
+  --ink:#1f3d46;--ink2:#3d5961;--mute:#587077;--bg:#f3f8f6;--band:#e3f0ec;--line:#cfe0db;
+  --sky:#9cc6e8;--skyd:#6c9fc9;--coral:#f3a094;--cord:#d57c6f;--sun:#f6d575;--sund:#d9b13f;--mint:#93d1bc;--mintd:#5fae95;
+  --kiwi:"Kiwi Maru","Hiragino Maru Gothic ProN",serif;--body:"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN",sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);line-height:1.8;-webkit-font-smoothing:antialiased;line-break:strict;overflow-wrap:break-word}
+button,a{font:inherit;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--skyd);outline-offset:3px}
+h1,h2,h3{font-family:var(--kiwi);font-weight:500;margin:0}
+.ib{display:inline-block}
+.in{max-width:1080px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-left)) 0 max(20px,env(safe-area-inset-right))}
+
+/* nav */
+.nav{display:flex;justify-content:space-between;align-items:center;padding-top:16px;padding-bottom:4px}
+.logo{display:flex;align-items:center;gap:9px;font-family:var(--kiwi);font-size:.95rem;color:var(--ink);text-decoration:none}
+.logo i{display:block;width:20px;height:20px;border-radius:6px;background:var(--coral);box-shadow:0 3px 0 var(--cord)}
+.nav a.l{font-size:.82rem;color:var(--ink2);text-decoration:none;border-bottom:1.5px solid var(--line)}
+
+/* hero */
+.hero{display:grid;gap:20px;padding-top:16px;padding-bottom:34px}
+.hero h1{font-size:clamp(1.7rem,7.6vw,2.9rem);line-height:1.5;letter-spacing:.01em}
+.hero p.lead{margin:14px 0 0;color:var(--ink2);font-size:.98rem;max-width:30em}
+.hero svg{width:min(300px,62%);height:auto;margin:0 auto;display:block}
+.cta{display:flex;width:100%;align-items:center;justify-content:center;min-height:60px;padding:0 34px;margin-top:24px;border:0;border-radius:16px;background:var(--ink);color:#fff;font-weight:700;font-size:1.02rem;letter-spacing:.04em;text-decoration:none;cursor:pointer;box-shadow:0 5px 0 #0f2229;transition:transform .12s,box-shadow .12s}
+.cta:active{transform:translateY(4px);box-shadow:0 1px 0 #0f2229}
+.facts{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0 0;padding:0;list-style:none}
+.facts li{font-size:.78rem;font-weight:700;padding:2px 13px;border-radius:99px;background:#fff;border:1.5px solid var(--line);color:var(--ink2)}
+
+/* three money */
+.three{display:grid;gap:12px;padding-bottom:44px}
+.m{display:flex;gap:14px;align-items:flex-start;padding:16px 18px;background:#fff;border:1.5px solid var(--line);border-radius:18px}
+.m .sq{flex:0 0 40px;height:40px;border-radius:11px}
+.m h3{font-size:1rem;margin-bottom:2px}
+.m p{margin:0;font-size:.84rem;color:var(--mute);line-height:1.7}
+
+/* diagnosis */
+.diag{display:none;background:var(--band);padding:14px 0 28px;scroll-margin-top:0}
+.diag.on{display:block}
+.dg{display:grid;gap:10px}
+.tower{display:flex;align-items:center;justify-content:center;gap:14px}
+.tower #tw{flex:0 0 auto}
+.tower svg{width:64px;height:auto;display:block}
+.tower .cap{margin:0;font-size:.85rem;font-weight:700;color:var(--ink2)}
+.panel{background:#fff;border-radius:22px;padding:16px 16px 18px;border:1.5px solid var(--line)}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:0}
+.back{border:0;background:none;color:var(--mute);font-size:.88rem;padding:10px 12px 10px 4px;min-height:44px;border-radius:8px;cursor:pointer}
+.count{font-size:.82rem;color:var(--mute)}
+.theme{margin:0;font-size:.78rem;font-weight:700;color:var(--mute)}
+.q{font-size:1.1rem;line-height:1.65;margin:4px 0 6px}
+.hint{margin:0;font-size:.82rem;color:var(--mute)}
+.ans{display:grid;gap:9px;margin-top:14px}
+.a{display:flex;align-items:center;gap:14px;width:100%;min-height:64px;padding:11px 12px;border:1.5px solid var(--line);border-radius:16px;background:#fff;text-align:left;color:var(--ink);cursor:pointer;transition:border-color .15s,background .15s}
+.a:active{border-color:var(--ink);background:#eaf4f0}
+@media(hover:hover){.a:hover{border-color:var(--ink2);background:#f8fbfa}}
+.k{flex:0 0 36px;height:36px;border-radius:10px;display:grid;place-items:center;font-weight:700}
+.k.A,.sq.A{background:var(--sky);box-shadow:0 3px 0 var(--skyd)}
+.k.B,.sq.B{background:var(--coral);box-shadow:0 3px 0 var(--cord)}
+.k.C,.sq.C{background:var(--sun);box-shadow:0 3px 0 var(--sund)}
+.t{font-size:.94rem;line-height:1.6}
+.badge{display:inline-block;font-size:.8rem;font-weight:700;padding:2px 14px;border-radius:99px;margin-bottom:8px}
+.res[data-t=A] .badge{background:#dcebf8}.res[data-t=B] .badge{background:#fde2dd}.res[data-t=C] .badge{background:#fbedbd}
+.res h2{font-size:1.5rem;line-height:1.5}
+.res .sub{margin:4px 0 0;font-size:.9rem;color:var(--ink2)}
+.res .cm{margin:16px 0 0;font-size:.92rem}
+.tip{margin-top:18px;padding:14px 16px;border-radius:14px;border-left:6px solid}
+.res[data-t=A] .tip{background:#eef5fb;border-color:var(--sky)}
+.res[data-t=B] .tip{background:#fef2f0;border-color:var(--coral)}
+.res[data-t=C] .tip{background:#fdf7e0;border-color:var(--sun)}
+.tip h3{font-size:.95rem;margin-bottom:4px}
+.tip p{margin:0;font-size:.88rem}
+.disc{margin:14px 0 0;font-size:.7rem;line-height:1.7;color:var(--mute)}
+
+/* seminar */
+.sem{display:none;background:var(--ink);color:#fff;padding:36px 0 44px}
+.sem.on{display:block}
+.sg{display:grid;gap:26px}
+.bridge{font-family:var(--kiwi);font-size:1rem;line-height:1.9;color:#cfe3de;margin:0 0 14px}
+.tag{display:inline-block;font-size:.74rem;font-weight:700;padding:2px 12px;border-radius:99px;margin:0 6px 6px 0}
+.tag.f{background:var(--sun);color:var(--ink)}.tag.p{background:rgba(255,255,255,.14)}
+.sem h2{font-size:clamp(1.5rem,6vw,2.1rem);line-height:1.6;margin:8px 0 10px}
+.sl{margin:0;font-size:.9rem;color:#d6e6e2}
+.me{margin:18px 0 0;padding:14px 16px;border-radius:14px;background:rgba(255,255,255,.1);font-size:.86rem}
+.me b{display:block;font-size:.8rem;color:var(--sun)}
+.topics{margin:0;padding:0;list-style:none}
+.topics li{display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-top:1px dashed rgba(255,255,255,.25)}
+.topics li:first-child{border-top:0;padding-top:0}
+.topics .sq{flex:0 0 38px;height:38px;border-radius:10px;display:grid;place-items:center}
+.topics svg{width:22px;height:22px;fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.topics strong{display:block;font-size:.95rem;line-height:1.55;margin-bottom:2px}
+.topics span{display:block;font-size:.82rem;color:#c3d8d3;line-height:1.7}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0;padding:0;list-style:none}
+.chips li{font-size:.76rem;padding:2px 12px;border-radius:99px;border:1.5px solid rgba(255,255,255,.3)}
+.cta.go{background:var(--coral);color:var(--ink);box-shadow:0 5px 0 var(--cord)}
+.cta.go:active{box-shadow:0 1px 0 var(--cord)}
+.warn{display:none;margin:10px 0 0;font-size:.78rem;color:var(--sun)}
+.note{margin:10px 0 0;font-size:.76rem;color:#c3d8d3}
+.retry{margin-top:22px;border:1.5px solid rgba(255,255,255,.35);background:none;color:#fff;border-radius:99px;padding:9px 22px;font-size:.82rem;cursor:pointer}
+footer{padding:22px 20px calc(30px + env(safe-area-inset-bottom));text-align:center;font-size:.74rem;color:var(--mute)}
+
+@keyframes drop{from{transform:translateY(-26px);opacity:0}to{transform:none;opacity:1}}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.drop{animation:drop .45s cubic-bezier(.3,1.5,.5,1)}
+.sem.on{animation:in .5s both}
+@media(min-width:820px){
+  .hero{grid-template-columns:1.15fr .85fr;align-items:center;gap:40px;padding-top:44px;padding-bottom:50px}
+  .three{grid-template-columns:repeat(3,1fr)}
+  .m{flex-direction:column}
+  .diag{padding:40px 0 52px}
+  .dg{grid-template-columns:240px 1fr;gap:36px;align-items:start}
+  .tower{position:sticky;top:24px;flex-direction:column;gap:6px}
+  .tower svg{width:210px}
+  .panel{padding:36px 38px}
+  .q{font-size:1.25rem}
+  .cta{display:inline-flex;width:auto}
+  .cta.go{width:100%}
+  .res h2{font-size:1.65rem}
+  .sg{grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
-<!-- 水彩イラスト用の共通グラデーション・ソフトフィルタ定義 -->
-<svg aria-hidden="true" width="0" height="0" style="position:absolute;overflow:hidden">
-  <defs>
-    <filter id="soft-wash" x="-20%" y="-20%" width="140%" height="140%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.045" numOctaves="3" seed="12" result="noise"/>
-      <feDisplacementMap in="SourceGraphic" in2="noise" scale="9" xChannelSelector="R" yChannelSelector="G" result="displaced"/>
-      <feGaussianBlur in="displaced" stdDeviation="3.2"/>
-    </filter>
-    <filter id="watercolor-wash" x="-25%" y="-25%" width="150%" height="150%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.038" numOctaves="3" seed="9" result="noise"/>
-      <feDisplacementMap in="SourceGraphic" in2="noise" scale="10" xChannelSelector="R" yChannelSelector="G" result="displaced"/>
-      <feGaussianBlur in="displaced" stdDeviation="3.6"/>
-    </filter>
-    <linearGradient id="grad-apricot" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FADAC4"/>
-      <stop offset="100%" stop-color="#F4B796"/>
-    </linearGradient>
-    <linearGradient id="grad-champagne" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FDF0CE"/>
-      <stop offset="100%" stop-color="#F3D18E"/>
-    </linearGradient>
-    <linearGradient id="grad-rose" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FCE4EC"/>
-      <stop offset="100%" stop-color="#EEB8C8"/>
-    </linearGradient>
-    <linearGradient id="grad-sage" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#E8F1E4"/>
-      <stop offset="100%" stop-color="#C5DAC0"/>
-    </linearGradient>
-    <linearGradient id="grad-gold-line" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#D7B17C"/>
-      <stop offset="50%" stop-color="#C19259"/>
-      <stop offset="100%" stop-color="#DFBE8F"/>
-    </linearGradient>
-  </defs>
-</svg>
-
-<div class="paper-grain" aria-hidden="true"></div>
-
-<div class="site-shell">
-  <div aria-hidden="true" class="ambient-wash w1"></div>
-  <div aria-hidden="true" class="ambient-wash w2"></div>
-  <div aria-hidden="true" class="ambient-wash w3"></div>
-
-  <main class="diagnosis-layout">
-    <!-- ヘッダー -->
-    <header class="editorial-intro">
-      <p class="intro-eyebrow">FAMILY &amp; FUTURE STYLE</p>
-      <h1 class="page-title">
-        おふたりの未来と、<br><span class="ib"><span class="accent">家族とお金</span>の準備診断</span>
-      </h1>
-      <p class="lead">
-        「いつか家族が増えたらいいな」と思ったら。<br>
-        5つの質問で、今のおふたりに合ったお金の備え方が見つかります。
-      </p>
-    </header>
-
-    <!-- 設問中のプログレス＆戻るバー -->
-    <nav class="nav-progress-bar" id="navProgressBar" aria-label="診断の進行状況">
-      <button class="back-step-btn" id="backStepBtn" type="button">
-        <i data-lucide="chevron-left"></i>
-        <span>前へ</span>
-      </button>
-      <div class="progress-track-wrap" role="progressbar" aria-valuemin="1" aria-valuemax="5" id="progressDotsWrap">
-        <span class="progress-segment active" data-dot="1"></span>
-        <span class="progress-segment" data-dot="2"></span>
-        <span class="progress-segment" data-dot="3"></span>
-        <span class="progress-segment" data-dot="4"></span>
-        <span class="progress-segment" data-dot="5"></span>
-      </div>
-      <span class="step-counter" id="stepCounter">01 / 05</span>
-    </nav>
-
-    <section class="stage" id="diagnosisStage">
-      <!-- スタート画面 -->
-      <article class="panel active" id="startPanel">
-        <div class="card-surface start-card">
-          <div aria-hidden="true" class="card-watercolor-glow glow-top"></div>
-          <div aria-hidden="true" class="card-watercolor-glow glow-bottom"></div>
-
-          <!-- トップ水彩イラスト -->
-          <div aria-hidden="true" class="start-hero-illustration">
-            <svg viewBox="0 0 214 148" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <g filter="url(#soft-wash)">
-                <circle cx="104" cy="76" r="48" fill="#FBD5BE" opacity="0.65"/>
-                <circle cx="146" cy="52" r="28" fill="#FDE5B8" opacity="0.72"/>
-                <circle cx="66" cy="92" r="30" fill="#F8CDD8" opacity="0.52"/>
-              </g>
-              <!-- 雲 -->
-              <path d="M36 108C36 103.5 40 100 44.5 100C46.5 96 51 94 55.5 95.5C59 93 64.5 94.5 66.5 98.5C70.5 99 73.5 102.5 73.5 106.5C73.5 110.5 70 113.5 66 113.5H42C38.5 113.5 36 111 36 108Z" fill="#FFFFFF" opacity="0.92"/>
-              <!-- コウノトリ -->
-              <path d="M68 64C74 52 92 50 106 56C116 60 124 58 130 52" stroke="#8C5840" stroke-width="1.4" stroke-linecap="round"/>
-              <path d="M74 68C74 58 86 52 100 54C111 56 118 62 118 69C118 76 108 81 94 80C82 79 74 75 74 68Z" fill="#FFFDFB" stroke="#8C5840" stroke-width="1.4"/>
-              <path d="M86 60C82 46 92 34 106 32C104 40 106 48 112 54" fill="#FFF7F0" stroke="#8C5840" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M92 53C93 47 97 42 102 40" stroke="#E5986E" stroke-width="1.2" stroke-linecap="round"/>
-              <path d="M114 60C120 58 125 52 126 46C127 40 133 38 137 42C140 45 139 50 135 52C130 54 124 62 117 66" fill="#FFFDFB" stroke="#8C5840" stroke-width="1.4" stroke-linecap="round"/>
-              <path d="M131 44.5C132 43.5 133.5 43.5 134.5 44.5" stroke="#5A3C2E" stroke-width="1.2" stroke-linecap="round"/>
-              <circle cx="133" cy="47.5" r="1.8" fill="#F29F7E"/>
-              <path d="M138 46L158 50L137 50.5" fill="#F6C87A" stroke="#8C5840" stroke-width="1.3" stroke-linejoin="round"/>
-              <path d="M76 72L54 80M74 75L56 85" stroke="#D99452" stroke-width="1.4" stroke-linecap="round"/>
-              <!-- 幸せの包み -->
-              <path d="M154 50V68" stroke="#8C5840" stroke-width="1.2" stroke-dasharray="2 2"/>
-              <path d="M142 74C142 67 148 64 154 64C160 64 166 67 166 74C166 82 160 88 154 88C148 88 142 82 142 74Z" fill="#FFFDFB" stroke="#8C5840" stroke-width="1.4"/>
-              <path d="M144 73C149 77 159 77 164 73" stroke="#E5986E" stroke-width="1.2" stroke-linecap="round"/>
-              <path d="M154 64C151 61 148 62.5 151 65C148 67.5 151 69 154 66C157 69 160 67.5 157 65C160 62.5 157 61 154 64Z" fill="#EB9D72"/>
-              <!-- 小さなおうちシルエット -->
-              <path d="M98 112L109 102L120 112V122H98V112Z" fill="#FFFDFB" stroke="#B88772" stroke-width="1.2" stroke-linejoin="round"/>
-              <rect x="106.5" y="115" width="5" height="7" rx="1.5" fill="#FDECE1"/>
-              <!-- ハートときらきら -->
-              <path d="M52 46C52 43.8 55 43 56 45.2C57 43 60 43.8 60 46C60 48.8 56 51.2 56 51.2C56 51.2 52 48.8 52 46Z" fill="#E88B9C"/>
-              <path d="M126 94L127.5 98L131.5 99.5L127.5 101L126 105L124.5 101L120.5 99.5L124.5 98L126 94Z" fill="#F0BE65"/>
-            </svg>
-          </div>
-
-          <div class="pill-badges">
-            <span class="pill-badge"><i data-lucide="clock"></i>約1分で完了</span>
-            <span class="pill-badge"><i data-lucide="sparkles"></i>全5問・無料</span>
-            <span class="pill-badge"><i data-lucide="heart"></i>まだ先の方もOK</span>
-          </div>
-
-          <h2 class="start-catch">
-            妊活・出産・子育てのお金のこと、<br>
-            「何から備えればいい？」をわかりやすく整理。
-          </h2>
-          <p class="start-description">
-            子どもを迎える未来に向けて気になるお金の話は、おふたりの暮らし方や価値観によってさまざまです。<br>
-            直感で5問に答えるだけで、今のおふたりにぴったりな「家計準備のスタイル」と「安心のヒント」がわかります。
-          </p>
-
-          <div class="check-preview">
-            <p class="check-preview-title">この診断でわかる3つのこと</p>
-            <ul class="check-preview-list">
-              <li>今のおふたりに合った「お金と家計の準備スタイル」</li>
-              <li>見落としがちな「費用・支援制度・もしもの備え」</li>
-              <li>無理なく始められる、これからの家計設計のヒント</li>
-            </ul>
-          </div>
-
-          <button class="primary-action-btn" id="startBtn" type="button">
-            <span>無料で診断をはじめる</span>
-            <i data-lucide="arrow-right"></i>
-          </button>
-          <p class="privacy-note">
-            ※氏名やメールアドレスなどの入力は一切ありません
-          </p>
-        </div>
-      </article>
-
-      <!-- QUESTION 1：お金について最初に浮かぶ関心 -->
-      <article class="panel question-panel" data-question="1">
-        <div class="card-surface">
-          <div aria-hidden="true" class="card-watercolor-glow glow-top"></div>
-          <div aria-hidden="true" class="card-watercolor-glow glow-bottom"></div>
-
-          <div class="question-top-visual">
-            <div aria-hidden="true" class="question-scene-badge">
-              <svg viewBox="0 0 84 72" fill="none">
-                <g filter="url(#soft-wash)">
-                  <circle cx="42" cy="36" r="26" fill="#FBD5BA" opacity="0.72"/>
-                  <circle cx="56" cy="24" r="14" fill="#FDE5B8" opacity="0.75"/>
-                </g>
-                <circle cx="33" cy="40" r="10" fill="#FFFDFB" stroke="#8C5840" stroke-width="1.4"/>
-                <circle cx="49" cy="41" r="9.5" fill="#FFF8F3" stroke="#8C5840" stroke-width="1.4"/>
-                <path d="M37 22C37 19.8 40 19 41 21.2C42 19 45 19.8 45 22C45 24.8 41 27.2 41 27.2C41 27.2 37 24.8 37 22Z" fill="#E68C5C"/>
-              </svg>
-            </div>
-            <p class="question-kicker">QUESTION 01 / 05</p>
-            <span class="question-theme-tag">いま気になるお金のこと</span>
-          </div>
-
-          <h2 class="question-heading">
-            「いつか家族が増えたらいいな」と思ったとき、お金のことで最初に気になりそうなのは？
-          </h2>
-          <p class="question-subhint">
-            今の気持ちにいちばん近いものを選んでみてください
-          </p>
-
-          <div class="answers">
-            <button class="answer-button" data-type="A" type="button">
-              <span class="answer-key">A</span>
-              <span class="answer-copy">妊活〜出産・子育てまでに「いつ・いくら必要か」のリアルな目安を知りたい</span>
-              <i data-lucide="chevron-right"></i>
-            </button>
-            <button class="answer-button" data-type="B" type="button">
-              <span class="answer-key">B</span>
-              <span class="answer-copy">子どもが生まれたあと、ふたりの働き方や毎月の家計がどう変わるか知りたい</span>
-              <i data-lucide="chevron-right"></i>
-            </button>
-            <button class="answer-button" data-type="C" type="button">
-              <span class="answer-key">C</span>
-              <span class="answer-copy">まずは補助金や手当など、どんなサポートが受けられるのか気軽に知っておきたい</span>
-              <i data-lucide="chevron-right"></i>
-            </button>
-          </div>
-        </div>
-      </article>
-
-      <!-- QUESTION 2：補助金・公的サポート制度の把握度 -->
-      <article class="panel question-panel" data-question="2">
-        <div class="card-surface">
-          <div aria-hidden="true" class="card-watercolor-glow glow-top"></div>
-          <div aria-hidden="true" class="card-watercolor-glow glow-bottom"></div>
-
-          <div class="question-top-visual">
-            <div aria-hidden="true" class="question-scene-badge">
-              <svg viewBox="0 0 84 72" fill="none">
-                <g filter="url(#soft-wash)">
-                  <circle cx="42" cy="36" r="26" fill="#FAD0B8" opacity="0.75"/>
-                  <circle cx="56" cy="44" r="15" fill="#FDE5B8" opacity="0.72"/>
-                </g>
-                <path d="M25 35L42 20L59 35V51H25V35Z" fill="#FFFDFB" stroke="#8C5840" stroke-width="1.4" stroke-linejoin="round"/>
-                <circle cx="42" cy="39" r="6.5" fill="#FDECE1" stroke="#D47B4E" stroke-width="1.3"/>
-                <path d="M42 36V42M39.5 39H44.5" stroke="#D47B4E" stroke-width="1.3" stroke-linecap="round"/>
-              </svg>
-            </div>
-            <p class="question-kicker">QUESTION 02 / 05</p>
-            <span class="question-theme-tag">補助金と公的サポート</span>
-          </div>
-
-          <h2 class="question-heading">
-            妊娠・出産や子育てでもらえる「補助金・公的制度」について、今の状況に近いのは？
-          </h2>
-          <p class="question-subhint">
-            実は申請しないと受け取れないお金もたくさんあります
-          </p>
-
-          <div class="answers">
-            <button class="answer-button" data-type="A" type="button">
-              <span class="answer-key">A</span>
-              <span class="answer-copy">制度の名前は聞くけれど、支援を差し引いて「実質いくら貯めればいいか」整理したい</span>
-              <i data-lucide="chevron-right"></i>
-            </button>
-            <button class="answer-button" data-type="B" type="button">
-              <span class="answer-key">B</span>
-              <span class="answer-copy">育休中の給付金などを含めて、今の生活ペースを無理なく保てるか確認したい</span>
-              <i data-lucide="chevron-right"></i>
-            </button>
-            <button class="answer-button" data-type="C" type="button">
-              <span class="answer-key">C</span>
-              <span class="answer-copy">どんな制度があるのかほとんど知らないので、イチからわかりやすく教えてほしい</span>
-              <i data-lucide="chevron-right"></i>
-            </button>
-          </div>
-        </div>
-      </article>
-
-      <!-- QUESTION 3：妊娠・出産時の「もしも（急な入院など）」への備え -->
-      <article class="panel question-panel" data-question="3">
-        <div class="card-surface">
-          <div aria-hidden="true" class="card-watercolor-glow glow-top"></div>
-          <div aria-hidden="true" class="card-watercolor-glow glow-bottom"></div>
-
-          <div class="question-top-visual">
-            <div aria-hidden="true" class="question-scene-badge">
-              <svg viewBox="0 0 84 72" fill="none">
-                <g filter="url(#soft-wash)">
-                  <circle cx="42" cy="36" r="26" fill="#FDE3B6" opacity="0.78"/>
-                  <circle cx="28" cy="46" r="15" fill="#F9C7B0" opacity="0.58"/>
-                </g>
-                <rect x="26" y="21" width="32" height="28" rx="6" fill="#FFFDFB" stroke="#8C5840" stroke-width="1.4"/>
-                <path d="M34 17V23M50 17V23M26 29H58" stroke="#8C5840" stroke-width="1.4" stroke-linecap="round"/>
-                <path d="M42 44V36M42 40C38 40 37 37 37 35C40 35 42 37 42 40ZM42 39C46 39 47 36 47 34C44 34 42 36 42 39Z" stroke="#7A9658" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </div>
-            <p class="question-kicker">QUESTION 03 / 05</p>
-            <span class="question-theme-tag">貯蓄と「もしも」の備え</span>
-          </div>
-
-          <h2 class="question-heading">
-            妊娠・出産時の急な入院や、想定外の出費への備えについてイメージはありますか？
-          </h2>
-          <p class="question-subhint">
-            通常費用だけでなく「もしもの時の医療費・休業」も大切な視点です
-          </p>
-
-          <div class="answers">
-            <button class="answer-button" data-type="A" type="button">
-              <span class="answer-key">A</span>
-              <span class="answer-copy">もし入院したらどのくらいの費用が必要で、今の貯蓄や公的保障で賄えるのか確認しておきたい</span>
-              <i data-lucide="chevron-right"></i>
-            </button>
-            <button class="answer-button" data-type="B" type="button">
-              <span class="answer-key">B</span>
-              <span class="answer-copy">今の暮らしも大切にしながら、急な出費にも慌てない家計のゆとりを作っておきたい</span>
-              <i data-lucide="chevron-right"></i>
-            </button>
-            <button class="answer-button" data-type="C" type="button">
-              <span class="answer-key">C</span>
-              <span class="answer-copy">妊娠中に入院するケースがあるのも知らなかったので、基本から聞いておきたい</span>
-              <i data-lucide="chevron-right"></i>
-            </button>
-          </div>
-        </div>
-      </article>
-
-      <!-- QUESTION 4：情報収集とパートナーとの家計共有 -->
-      <article class="panel question-panel" data-question="4">
-        <div class="card-surface">
-          <div aria-hidden="true" class="card-watercolor-glow glow-top"></div>
-          <div aria-hidden="true" class="card-watercolor-glow glow-bottom"></div>
-
-          <div class="question-top-visual">
-            <div aria-hidden="true" class="question-scene-badge">
-              <svg viewBox="0 0 84 72" fill="none">
-                <g filter="url(#soft-wash)">
-                  <circle cx="42" cy="36" r="26" fill="#FDE4B6" opacity="0.78"/>
-                  <circle cx="28" cy="26" r="14" fill="#F9C5B2" opacity="0.58"/>
-                </g>
-                <path d="M26 26C32 26 38.5 28 42 31C45.5 28 52 26 58 26V48C52 48 45.5 50 42 52C38.5 50 32 48 26 48V26Z" fill="#FFFDFB" stroke="#8C5840" stroke-width="1.4" stroke-linejoin="round"/>
-                <path d="M42 31V52" stroke="#8C5840" stroke-width="1.3"/>
-                <path d="M42 15L43.5 18.5L47 20L43.5 21.5L42 25L40.5 21.5L37 20L40.5 18.5L42 15Z" fill="#EB9D72"/>
-              </svg>
-            </div>
-            <p class="question-kicker">QUESTION 04 / 05</p>
-            <span class="question-theme-tag">情報収集とおふたりの家計</span>
-          </div>
-
-          <h2 class="question-heading">
-            将来のお金や家計設計について調べたり、パートナーと話すときに感じることは？
-          </h2>
-          <p class="question-subhint">
-            SNSの体験談は家庭ごとに条件が違うため比較が難しいです
-          </p>
-
-          <div class="answers">
-            <button class="answer-button" data-type="A" type="button">
-              <span class="answer-key">A</span>
-              <span class="answer-copy">WEBやSNS等の断片的な情報ではなく、お金のプロ（FP）から根拠のある数字を聞いて整理したい</span>
-              <i data-lucide="chevron-right"></i>
-            </button>
-            <button class="answer-button" data-type="B" type="button">
-              <span class="answer-key">B</span>
-              <span class="answer-copy">自分だけで抱えず、パートナーと自然なきっかけで家計の目線を合わせられたら嬉しい</span>
-              <i data-lucide="chevron-right"></i>
-            </button>
-            <button class="answer-button" data-type="C" type="button">
-              <span class="answer-key">C</span>
-              <span class="answer-copy">情報が多すぎて何から調べれば良いか分からないので、大事な要点だけシンプルに知りたい</span>
-              <i data-lucide="chevron-right"></i>
-            </button>
-          </div>
-        </div>
-      </article>
-
-      <!-- QUESTION 5：今日手に入れたい安心 -->
-      <article class="panel question-panel" data-question="5">
-        <div class="card-surface">
-          <div aria-hidden="true" class="card-watercolor-glow glow-top"></div>
-          <div aria-hidden="true" class="card-watercolor-glow glow-bottom"></div>
-
-          <div class="question-top-visual">
-            <div aria-hidden="true" class="question-scene-badge">
-              <svg viewBox="0 0 84 72" fill="none">
-                <g filter="url(#soft-wash)">
-                  <circle cx="42" cy="36" r="26" fill="#FBD3BA" opacity="0.75"/>
-                  <circle cx="56" cy="24" r="14" fill="#FDE6BA" opacity="0.75"/>
-                </g>
-                <path d="M32 36C32 45 38.5 51 47 51C53.5 51 59 46.5 61 41C56.5 43.8 50 43.8 45.2 40.5C40.5 37.2 38.5 31 40 25C35.2 26.8 32 31 32 36Z" fill="#FFFDFB" stroke="#8C5840" stroke-width="1.4" stroke-linejoin="round"/>
-                <path d="M52 26L53.5 29.5L57 31L53.5 32.5L52 36L50.5 32.5L47 31L50.5 29.5L52 26Z" fill="#F0BE65"/>
-              </svg>
-            </div>
-            <p class="question-kicker">QUESTION 05 / 05</p>
-            <span class="question-theme-tag">理想のこれから</span>
-          </div>
-
-          <h2 class="question-heading">
-            おふたりの未来のお金について、今もらったら一番うれしいアドバイスはどれですか？
-          </h2>
-          <p class="question-subhint">
-            最後の質問です。直感でお選びください。
-          </p>
-
-          <div class="answers">
-            <button class="answer-button" data-type="A" type="button">
-              <span class="answer-key">A</span>
-              <span class="answer-copy">子育てや教育費までの見通しと目標貯蓄額がはっきり分かり、「これなら大丈夫」と思える資金計画のコツ</span>
-              <i data-lucide="chevron-right"></i>
-            </button>
-            <button class="answer-button" data-type="B" type="button">
-              <span class="answer-key">B</span>
-              <span class="answer-copy">育休や働き方の変化があっても、無理なく続けられる家計設計のコツ</span>
-              <i data-lucide="chevron-right"></i>
-            </button>
-            <button class="answer-button" data-type="C" type="button">
-              <span class="answer-key">C</span>
-              <span class="answer-copy">気負わずに「まずはここから始めよう」と思える、分かりやすいお金の基礎</span>
-              <i data-lucide="chevron-right"></i>
-            </button>
-          </div>
-        </div>
-      </article>
-
-      <!-- 診断結果パネル -->
-      <article class="panel" id="resultPanel" aria-live="polite">
-        <div class="card-surface result-card" id="resultCard" data-theme="A">
-          <div aria-hidden="true" class="card-watercolor-glow glow-top"></div>
-          <div aria-hidden="true" class="card-watercolor-glow glow-bottom"></div>
-
-          <div class="result-top-nav">
-            <button class="back-step-btn" id="resultBackBtn" type="button">
-              <i data-lucide="chevron-left"></i>
-              <span>前へ</span>
-            </button>
-          </div>
-
-          <div class="result-header">
-            <span class="result-banner">あなたの診断結果</span>
-            <p class="result-label" id="resultLabel">TYPE A</p>
-            <h2 class="result-heading" id="resultHeading"></h2>
-            <div aria-hidden="true" class="result-illustration-wrap" id="resultIllustration"></div>
-            <div aria-hidden="true" class="ornament-divider"><span>✦</span></div>
-          </div>
-
-          <p class="type-comment" id="resultComment"></p>
-
-          <div class="prepare-point-box">
-            <h3 class="result-sub-title">
-              <i data-lucide="check-circle-2"></i>
-              <span>今のおふたりにおすすめの準備ポイント</span>
-            </h3>
-            <p class="prepare-point-text" id="resultHint"></p>
-          </div>
-
-          <p class="disclaimer">
-            ※この診断は回答傾向に合わせた情報整理のための簡易コンテンツであり、個別の家計診断やライフプラン判定を行うものではありません。
-          </p>
-        </div>
-      </article>
-    </section>
-
-    <!-- ===== セミナー案内エリア ===== -->
-    <section class="seminar-section" id="seminarSection">
-      <div class="bridge-connector" aria-hidden="true"></div>
-
-      <!-- 枠を外して背景に馴染ませた信頼感・特典セクション -->
-      <div class="trust-band">
-        <p class="trust-bridge-copy" id="personalBridgeCopy">
-          妊活にまつわるお金の知識を、<br><strong>元BPプランナーのFP</strong>から<br>分かりやすく学んでみませんか？
-        </p>
-        <span class="trust-eyebrow">
-          <i data-lucide="award"></i>
-          BPメンバーズクラブ特典
-        </span>
-        <h3 class="trust-heading">
-          結婚式のあとも続く、<span class="accent">安心のライフサポート</span>
-        </h3>
-        <p class="trust-lead">
-          「BPメンバーズクラブ」の特典として、当社グループ会社<strong>「マネースマート」のFP</strong>がご結婚式後の暮らしもサポートいたします。セミナーや個別相談は<strong>BPのOB・OGのご夫婦</strong>にも多くご利用いただいていますので、初めての方もぜひお気軽にご参加ください。
-        </p>
-
-        <div class="trust-pillars">
-          <div class="trust-pillar">
-            <div class="trust-pillar-icon t2"><i data-lucide="gift"></i></div>
-            <div class="trust-pillar-text">
-              <strong>参加・相談 ずっと無料</strong>
-              <span>メンバーズ特典</span>
-            </div>
-          </div>
-          <div class="trust-pillar">
-            <div class="trust-pillar-icon t3"><i data-lucide="shield-check"></i></div>
-            <div class="trust-pillar-text">
-              <strong>無理な勧誘 一切なし</strong>
-              <span>情報収集のみOK</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="seminar-card">
-        <div aria-hidden="true" class="card-watercolor-glow glow-top"></div>
-        <div aria-hidden="true" class="card-watercolor-glow glow-bottom"></div>
-
-        <div class="seminar-header">
-          <div class="seminar-kicker-row">
-            <span class="seminar-tag-free">参加無料・オンライン</span>
-            <span class="seminar-tag-fp">マネースマートFPが解説</span>
-          </div>
-          <h2 class="seminar-title">
-            おふたりの未来がぐっと安心になる<br>
-            <span class="hl">「妊活・出産・</span><span class="ib"><span class="hl">子育てのお金」</span>講座</span>
-          </h2>
-          <p class="seminar-lead">
-            必要な費用の目安から公的制度、急な入院の備え、出産後の家計設計まで。「何から始めればいい？」がすっきり整理でき、おふたりらしい備え方が見つかります。
-          </p>
-        </div>
-
-        <!-- サクッと読める3つの学べること -->
-        <h3 class="curriculum-heading">セミナーでわかる3つのこと</h3>
-        <div class="curriculum-grid">
-          <div class="curriculum-card">
-            <div class="curriculum-icon c1"><i data-lucide="coins"></i></div>
-            <div class="curriculum-body">
-              <strong>妊活〜出産・子育ての「リアルな費用」と支援制度</strong>
-            </div>
-          </div>
-
-          <div class="curriculum-card">
-            <div class="curriculum-icon c2"><i data-lucide="umbrella"></i></div>
-            <div class="curriculum-body">
-              <strong>急な入院など「妊娠・出産時のもしも」への備え</strong>
-            </div>
-          </div>
-
-          <div class="curriculum-card">
-            <div class="curriculum-icon c3"><i data-lucide="home"></i></div>
-            <div class="curriculum-body">
-              <strong>育休・出産後の「無理のないおふたりの家計設計」</strong>
-            </div>
-          </div>
-        </div>
-
-        <!-- 気軽に参加できる安心チップ -->
-        <div class="easy-join-chips">
-          <span class="join-chip"><i data-lucide="video-off"></i>カメラ・マイクOFFでの参加OK</span>
-          <span class="join-chip"><i data-lucide="users"></i>おひとり・ご夫婦どちらも歓迎</span>
-          <span class="join-chip"><i data-lucide="coffee"></i>まだ予定が先でもOK</span>
-          <span class="join-chip"><i data-lucide="smartphone"></i>スマホで視聴OK</span>
-        </div>
-
-        <!-- 申し込みボタン -->
-        <div class="cta-action-area">
-          <a class="seminar-cta-button" href="https://www.bridal-produce.co.jp/members/lifesupport/money/index.html" id="seminarCtaLink">
-            <span>無料セミナーの詳細・日程を見てみる</span>
-            <i data-lucide="arrow-right"></i>
-          </a>
-          <p class="seminar-cta-note">
-            ※スマホから簡単1分<br>まずは情報収集だけのご参加も大歓迎です
-          </p>
-        </div>
-
-        <!-- 個別相談案内（セミナー枠内に統合） -->
-        <div class="consult-inline">
-          <p class="consult-lead">
-            「おふたりの状況に合わせてFPと直接話したい」という方は、ぜひ個別相談をご利用ください。
-          </p>
-          <a class="consult-cta-button" href="https://forms.gle/ZKc7iFSYqfWxuNuV6" target="_blank" rel="noopener noreferrer">
-            <span>無料個別相談はこちらから</span>
-            <i data-lucide="arrow-right"></i>
-          </a>
-        </div>
-      </div>
-
-      <div class="retry-wrap">
-        <button class="retry-button" id="retryBtn" type="button">
-          <i data-lucide="rotate-ccw"></i>
-          <span>もう一度診断する</span>
-        </button>
-      </div>
-    </section>
-
-    <footer class="quiet-footer">
-      FAMILY &amp; FUTURE STYLE<br>おふたりの未来に、納得できるお金の準備を。
-    </footer>
-  </main>
+<div class="in nav">
+  <a class="logo" href="#top"><i></i>ふたりのお金の積み木診断</a>
+  <a class="l" href="#sem">セミナーについて</a>
 </div>
 
+<header class="in hero" id="top">
+  <div>
+    <h1><span class="ib">妊娠・出産・</span><span class="ib">子育てのお金、</span><span class="ib">ふたりの準備は</span><span class="ib">何から？</span></h1>
+    <p class="lead">「いつか家族が増えたらいいな」と思ったときに気になるお金のことを、5つの質問で整理します。答えるたびに、ふたりの積み木タワーが育っていきます。</p>
+    <ul class="facts"><li>約1分</li><li>全5問</li><li>入力・登録なし</li></ul>
+    <button class="cta" id="go" type="button">診断をはじめる</button>
+  </div>
+  <div id="heroArt" aria-hidden="true"></div>
+</header>
+
+<section class="in three" aria-label="診断でわかること">
+  <div class="m"><i class="sq A"></i><div><h3>かかるお金</h3><p>妊活から出産、子育てまで、お金がかかるタイミングと全体像がわかります。</p></div></div>
+  <div class="m"><i class="sq B"></i><div><h3>もらえるお金</h3><p>出産や育休で使える公的な制度。申請が必要なものも整理できます。</p></div></div>
+  <div class="m"><i class="sq C"></i><div><h3>もしもの備え</h3><p>入院や収入の変化など、想定外のことへの考え方のヒントが見つかります。</p></div></div>
+</section>
+
+<section class="diag" id="diag" aria-label="診断">
+  <div class="in dg">
+    <div class="tower" aria-hidden="true"><div id="tw"></div><p class="cap" id="cap"></p></div>
+    <div class="panel" id="panel" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="sem" id="sem">
+  <div class="in sg">
+    <div>
+      <p class="bridge" id="bridge"></p>
+      <span class="tag f">参加無料・オンライン</span><span class="tag p">FPが解説</span>
+      <h2>妊活・出産・子育ての<br>お金セミナー</h2>
+      <p class="sl">ネットでは断片的になりやすい費用と制度を、FPがひとつながりにして伝えます。</p>
+      <div class="me"><b id="meT"></b><span id="meX"></span></div>
+    </div>
+    <div>
+      <ul class="topics" id="topics"></ul>
+      <ul class="chips"><li>顔出し・マイクOFFで参加OK</li><li>ひとり参加・夫婦参加どちらも</li><li>まだ予定が先でもOK</li><li>無理な勧誘なし</li></ul>
+      <a class="cta go" id="cta" href="#">無料セミナーの日程を見る</a>
+      <p class="warn" id="warn" role="alert">申込ページのURLが未設定です。スクリプト冒頭の SEMINAR_URL を設定してください。</p>
+      <p class="note">スマホから1分で申し込めます。情報収集だけの参加も歓迎です。</p>
+      <button class="retry" id="retry" type="button">もう一度診断する</button>
+    </div>
+  </div>
+</section>
+
+<footer>Family &amp; Future Style｜ふたりの未来に、納得できるお金の準備を。</footer>
+
 <script>
-(() => {
-  "use strict";
+(()=>{
+"use strict";
+// 公開前に、セミナー詳細・申込ページのURLを設定してください
+const SEMINAR_URL="https://www.bridal-produce.co.jp/members/lifesupport/money/index.html";
 
-  // ★公開時に実際のセミナー概要・申込ページのURLを設定してください（空文字の場合は案内アラートを表示します）
-  const SEMINAR_URL = "https://www.bridal-produce.co.jp/members/lifesupport/money/index.html";
-
-  if (typeof lucide !== "undefined") {
-    lucide.createIcons();
-  }
-
-  const totalQuestions = 5;
-  const selectedAnswers = [];
-  let currentStep = 0;
-
-  const startPanel = document.getElementById("startPanel");
-  const questionPanels = [...document.querySelectorAll(".question-panel")];
-  const resultPanel = document.getElementById("resultPanel");
-  const resultCard = document.getElementById("resultCard");
-  const seminarSection = document.getElementById("seminarSection");
-  const navProgressBar = document.getElementById("navProgressBar");
-  const diagnosisStage = document.getElementById("diagnosisStage");
-  const progressSegments = [...document.querySelectorAll(".progress-segment")];
-  const progressDotsWrap = document.getElementById("progressDotsWrap");
-  const stepCounter = document.getElementById("stepCounter");
-  const backStepBtn = document.getElementById("backStepBtn");
-
-  // 各タイプの洗練された水彩ボタニカルイラスト＆FPテーマ連動コンテンツ
-  const resultData = {
-    A: {
-      label: "TYPE A",
-      heading: "一つ一つ安心に変えていく堅実タイプ",
-      illustration: `
-        <svg viewBox="0 0 210 150" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <g filter="url(#soft-wash)">
-            <circle cx="96" cy="76" r="48" fill="#FDE4B6" opacity="0.74"/>
-            <circle cx="136" cy="64" r="34" fill="#FBD3BA" opacity="0.56"/>
-            <circle cx="72" cy="96" r="28" fill="#FCECC8" opacity="0.65"/>
-          </g>
-          <rect x="64" y="42" width="46" height="62" rx="7" fill="#FFFDFB" stroke="#8C5840" stroke-width="1.4"/>
-          <path d="M73 42V104" stroke="#E8B968" stroke-width="1.3"/>
-          <path d="M82 58H98M82 67H98M82 76H92" stroke="#8C5840" stroke-width="1.3" stroke-linecap="round"/>
-          <path d="M84 104V114L88 111L92 114V104" fill="#F2A47E" stroke="#8C5840" stroke-width="1.2" stroke-linejoin="round"/>
-          <path d="M114 102C122 85 130 66 140 44" stroke="#7A9658" stroke-width="1.4" stroke-linecap="round"/>
-          <path d="M121 86C128 83 135 80 142 75" stroke="#7A9658" stroke-width="1.2" stroke-linecap="round"/>
-          <path d="M127 71C121 67 116 62 113 55" stroke="#7A9658" stroke-width="1.2" stroke-linecap="round"/>
-          <circle cx="140" cy="44" r="5" fill="#F4C968"/>
-          <circle cx="130" cy="51" r="4.2" fill="#F8DA8E"/>
-          <circle cx="144" cy="56" r="4.2" fill="#F4C968"/>
-          <circle cx="123" cy="63" r="4.8" fill="#F4C968"/>
-          <circle cx="135" cy="68" r="4" fill="#F8DA8E"/>
-          <circle cx="143" cy="75" r="4.2" fill="#F4C968"/>
-          <circle cx="113" cy="55" r="4" fill="#F8DA8E"/>
-          <path d="M52 62L53.5 65.5L57 67L53.5 68.5L52 72L50.5 68.5L47 67L50.5 65.5L52 62Z" fill="#E8B968"/>
-          <circle cx="150" cy="88" r="2.2" fill="#D47B4E"/>
-        </svg>
-      `,
-      comment: "将来の家族や暮らしを見据えて、「早めに正しいお金の情報を知って備えておきたい」と考えられる誠実なあなた。<br>曖昧な不安をそのままにせず、疑問を一つ一つクリアにしていくことで、確かな安心へと変えていける頼もしい堅実タイプです。",
-      hint: "妊活から出産・子育てまでにかかる費用の全体像と、使える公的サポート（一時金や手当、急な入院時の保障など）をあわせて知っておくと、実際に準備しておきたい目標貯蓄額が見えてぐっと安心できます。",
-      bridgeCopy: "一つ一つ整理して安心したいあなたへ。<br>妊活にまつわるお金の知識を、<br><strong>元BPプランナーのFP</strong>から<br>分かりやすく学んでみませんか？",
-      focusTitle: "堅実タイプのあなたにおすすめのポイント",
-      focusText: "妊活〜子育ての費用目安や、急な入院など「もしも」の時に使えるサポートまで、気になる資金計画のコツを根拠ある数字とともに分かりやすく学べます。"
-    },
-    B: {
-      label: "TYPE B",
-      heading: "今の暮らしと将来の安心を両立する<br>バランスタイプ",
-      illustration: `
-        <svg viewBox="0 0 210 150" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <g filter="url(#soft-wash)">
-            <circle cx="105" cy="76" r="50" fill="#FAD0DC" opacity="0.65"/>
-            <circle cx="68" cy="66" r="30" fill="#FDE5B8" opacity="0.65"/>
-            <circle cx="142" cy="88" r="30" fill="#FBD0BA" opacity="0.55"/>
-          </g>
-          <path d="M121 58V46H128V64" fill="#FFF9F4" stroke="#8C5840" stroke-width="1.4" stroke-linejoin="round"/>
-          <path d="M122 33C122 30.5 125.5 29.5 127 32C128.5 29.5 132 30.5 132 33C132 36.2 127 39 127 39C127 39 122 36.2 122 33Z" fill="#DF8599"/>
-          <path d="M72 40L73.5 43.5L77 45L73.5 46.5L72 50L70.5 46.5L67 45L70.5 43.5L72 40Z" fill="#F0BE65"/>
-          <path d="M74 70L105 44L136 70V96H74V70Z" fill="#FFFDFB" stroke="#8C5840" stroke-width="1.4" stroke-linejoin="round"/>
-          <path d="M68 72L105 42L142 72" stroke="#8C5840" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-          <rect x="98" y="78" width="14" height="18" rx="3" fill="#FCEEF2" stroke="#8C5840" stroke-width="1.3"/>
-          <circle cx="105" cy="62" r="5.5" fill="#FEF1D8" stroke="#8C5840" stroke-width="1.3"/>
-          <path d="M46 96H164" stroke="#8C5840" stroke-width="1.3" stroke-linecap="round"/>
-          <path d="M60 96V86M60 90C57 90 55 87 55 85C58 85 60 87 60 90Z" stroke="#7A9658" stroke-width="1.3" stroke-linecap="round"/>
-          <path d="M150 96V85M150 89C153 89 155 86 155 84C152 84 150 86 150 89Z" stroke="#7A9658" stroke-width="1.3" stroke-linecap="round"/>
-          <path d="M87 106H100V110C100 113.5 97.5 115 93.5 115C89.5 115 87 113.5 87 110V106Z" fill="#FFFDFB" stroke="#8C5840" stroke-width="1.3"/>
-          <path d="M100 107.5H102C103.2 107.5 104 108.5 104 109.5C104 110.5 103.2 111.5 102 111.5H100" stroke="#8C5840" stroke-width="1.2"/>
-          <path d="M110 106H123V110C123 113.5 120.5 115 116.5 115C112.5 115 110 113.5 110 110V106Z" fill="#FCEEF2" stroke="#8C5840" stroke-width="1.3"/>
-          <path d="M123 107.5H125C126.2 107.5 127 108.5 127 109.5C127 110.5 126.2 111.5 125 111.5H123" stroke="#8C5840" stroke-width="1.2"/>
-        </svg>
-      `,
-      comment: "おふたりの時間やキャリア、今の生活ペースも大切にしながら、無理なく将来のお金を整えたいあなた。<br>我慢ばかりの貯蓄ではなく、今の暮らしの心地よさと将来の安心を上手に両立できる素敵なバランス感覚を持っています。",
-      hint: "出産後の生活費や、育休・働き方の変化でおふたりの家計がどう変わるかをざっくり知っておくと、今の暮らしも楽しみながら無理のないペースで将来を話し合えます。",
-      bridgeCopy: "おふたりのペースを大切にしたいあなたへ。<br>妊活にまつわるお金の知識を、<br><strong>元BPプランナーのFP</strong>から<br>分かりやすく学んでみませんか？",
-      focusTitle: "バランスタイプのあなたにおすすめのポイント",
-      focusText: "育休や働き方の変化に合わせた、無理のない家計設計のコツがわかり、おふたりで将来を楽しく話すきっかけにもぴったりです。"
-    },
-    C: {
-      label: "TYPE C",
-      heading: "まずは知ることから一歩踏み出す自然体タイプ",
-      illustration: `
-        <svg viewBox="0 0 210 150" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <g filter="url(#soft-wash)">
-            <circle cx="105" cy="78" r="48" fill="#E6EED4" opacity="0.76"/>
-            <circle cx="68" cy="76" r="32" fill="#FDE4B8" opacity="0.68"/>
-            <circle cx="138" cy="66" r="28" fill="#FBD3BA" opacity="0.58"/>
-          </g>
-          <rect x="64" y="68" width="30" height="30" rx="6" fill="#FFFDFB" stroke="#8C5840" stroke-width="1.4"/>
-          <path d="M69 75H89" stroke="#E5986E" stroke-width="1.2" stroke-linecap="round"/>
-          <path d="M94 87L111 68" stroke="#8C5840" stroke-width="1.4" stroke-linecap="round"/>
-          <path d="M109 66L114 70" stroke="#8C5840" stroke-width="1.6" stroke-linecap="round"/>
-          <path d="M64 73C55 73 55 91 64 91" stroke="#8C5840" stroke-width="1.4" stroke-linecap="round"/>
-          <circle cx="117" cy="73" r="1.5" fill="#85B3C9"/>
-          <circle cx="120" cy="79" r="1.5" fill="#85B3C9"/>
-          <path d="M132 98V74" stroke="#7A9658" stroke-width="1.5" stroke-linecap="round"/>
-          <path d="M132 82C122 82 119 76 119 71C126 71 132 76 132 82Z" fill="#FFFDFB" stroke="#7A9658" stroke-width="1.4" stroke-linejoin="round"/>
-          <path d="M132 79C142 79 145 73 145 68C138 68 132 73 132 79Z" fill="#EEF4E4" stroke="#7A9658" stroke-width="1.4" stroke-linejoin="round"/>
-          <circle cx="132" cy="63" r="5" fill="#F29E74"/>
-          <circle cx="132" cy="63" r="2" fill="#FFFDFB"/>
-          <path d="M122 98C124 94 140 94 142 98" fill="#EFE4D6" stroke="#8C5840" stroke-width="1.3" stroke-linecap="round"/>
-          <path d="M48 98H162" stroke="#8C5840" stroke-width="1.3" stroke-linecap="round"/>
-          <path d="M148 42L149.5 45.5L153 47L149.5 48.5L148 52L146.5 48.5L143 47L146.5 45.5L148 42Z" fill="#F0BE65"/>
-        </svg>
-      `,
-      comment: "今のおふたりの毎日を大切にしながら、気負わず自然体で将来を考えられるあなた。<br>「まだ具体的じゃないけれど、いざという時に困らないようまずは基本から知っておこう」と一歩踏み出せる柔軟さは、これからのおふたりを支える心強い味方になります。",
-      hint: "最初から難しいことを調べなくても大丈夫。まずは「どんな費用がかかり、どんな補助金やサポートがあるのか」のお金の基礎だけを気軽に知っておくことが、将来の心強いお守りになります。",
-      bridgeCopy: "まずは基本から知りたいあなたへ。<br>妊活にまつわるお金の知識を、<br><strong>元BPプランナーのFP</strong>から<br>分かりやすく学んでみませんか？",
-      focusTitle: "自然体タイプのあなたにおすすめのポイント",
-      focusText: "専門用語をかみ砕いた初心者向けの分かりやすい内容なので、「何から知ればいいかわからない」という方でもお金の基礎から安心して気軽に聞けます。"
+const $=id=>document.getElementById(id);
+const L={A:"#9cc6e8",B:"#f3a094",C:"#f6d575",mint:"#93d1bc"};
+const D={A:"#6c9fc9",B:"#d57c6f",C:"#d9b13f",mint:"#5fae95"};
+const ICON={
+ coin:'<circle cx="18" cy="18" r="11"/><path d="M13 12l5 7 5-7M18 19v8M14 21h8M14 24h8"/>',
+ doc:'<path d="M10 7h16v22H10z"/><path d="M14 14h8M14 18h8M14 22h5"/>',
+ umb:'<path d="M6 19a12 12 0 0124 0z"/><path d="M18 19v7a3 3 0 01-6 0"/>',
+ chat:'<path d="M7 9h22v14H17l-6 5v-5H7z"/><path d="M13 15h10"/>',
+ star:'<path d="M18 6l3.4 7.4 8 .8-6 5.4 1.8 7.9L18 23.4 10.8 27.5l1.8-7.9-6-5.4 8-.8z"/>'
+};
+const OFF=[0,-8,6,-5,4];
+// 積み木タワー：答えた順に下から積む。色は選んだタイプ(A/B/C)
+function tower(ans,cur,final){
+  let s=`<svg viewBox="${final?"0 -44 160 268":"0 -6 160 232"}" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="216" width="144" height="5" rx="2.5" fill="#cfe0db"/>`;
+  for(let i=0;i<5;i++){
+    const x=20+OFF[i],y=178-i*40;
+    if(i<ans.length){const t=ans[i];
+      s+=`<g${i===ans.length-1&&!final?' class="drop"':''}><rect x="${x}" y="${y+5}" width="120" height="34" rx="8" fill="${D[t]}"/><rect x="${x}" y="${y}" width="120" height="34" rx="8" fill="${L[t]}"/><rect x="${x+10}" y="${y+9}" width="16" height="6" rx="3" fill="#fff" opacity=".45"/></g>`;
+    }else{
+      s+=`<rect x="${x}" y="${y}" width="120" height="34" rx="8" fill="none" stroke="${i===cur?"#1f3d46":"#b6cbc5"}" stroke-width="2" stroke-dasharray="5 5"/>`;
     }
-  };
-
-  function scrollToDiagnosisArea() {
-    const target = navProgressBar.classList.contains("visible") ? navProgressBar : diagnosisStage;
-    if (!target) return;
-    const rect = target.getBoundingClientRect();
-    const targetTop = window.scrollY + rect.top - 16;
-    window.scrollTo({
-      top: Math.max(0, targetTop),
-      behavior: "smooth"
-    });
   }
-
-  function updateProgressUI(step) {
-    progressDotsWrap.setAttribute("aria-valuenow", String(step));
-    stepCounter.textContent = `0${step} / 0${totalQuestions}`;
-    progressSegments.forEach((seg, idx) => {
-      const segNum = idx + 1;
-      seg.classList.toggle("active", segNum === step);
-      seg.classList.toggle("done", segNum < step);
-    });
+  if(final){const x=20+OFF[4]+60,y=-2,w=final;
+    if(w==="A")s+=`<path d="M${x} ${y}V-38" stroke="#1f3d46" stroke-width="3" stroke-linecap="round"/><path d="M${x+1} -37l26 9-26 9z" fill="${L.B}" stroke="${D.B}" stroke-width="1.5" stroke-linejoin="round"/>`;
+    if(w==="B")s+=`<path d="M${x} ${y-4}C${x-26} ${y-24} ${x-14} ${y-44} ${x} ${y-30}C${x+14} ${y-44} ${x+26} ${y-24} ${x} ${y-4}Z" fill="${L.B}" stroke="${D.B}" stroke-width="1.5"/>`;
+    if(w==="C")s+=`<path d="M${x} ${y}V-22" stroke="${D.mint}" stroke-width="3" stroke-linecap="round"/><path d="M${x} -12c-18 0-24-10-24-20 16 0 24 8 24 20ZM${x} -18c14 0 21-8 21-17-13 0-21 6-21 17Z" fill="${L.mint}" stroke="${D.mint}" stroke-width="1.6"/>`;
   }
+  return s+"</svg>";
+}
+// ヒーロー用タワー（3-2-1のピラミッド＋コイン）
+(()=>{
+  const b=(x,y,k)=>`<rect x="${x}" y="${y+5}" width="56" height="44" rx="9" fill="${D[k]}"/><rect x="${x}" y="${y}" width="56" height="44" rx="9" fill="${L[k]}"/>`;
+  $("heroArt").innerHTML=`<svg viewBox="0 0 260 230" xmlns="http://www.w3.org/2000/svg"><rect x="10" y="215" width="240" height="5" rx="2.5" fill="#cfe0db"/>`+
+  b(22,166,"A")+b(86,166,"B")+b(150,166,"C")+b(54,116,"C")+b(118,116,"A")+b(86,66,"B")+
+  `<circle cx="114" cy="31" r="19" fill="${D.C}"/><circle cx="114" cy="27" r="19" fill="${L.C}"/><path d="M107 19l7 9 7-9M114 29v11M109 32h10M109 36h10" stroke="#1f3d46" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`+
+  `<path d="M222 190c-14-10-9-22 0-16 9-6 14 6 0 16z" fill="${L.B}" stroke="${D.B}" stroke-width="1.5"/></svg>`;
+})();
 
-  function showStart() {
-    currentStep = 0;
-    selectedAnswers.length = 0;
-    navProgressBar.classList.remove("visible");
-    startPanel.classList.add("active");
-    questionPanels.forEach(p => p.classList.remove("active"));
-    resultPanel.classList.remove("active");
-    seminarSection.classList.remove("visible");
-    scrollToDiagnosisArea();
-  }
+const Q=[
+ {i:"coin",tag:"いま気になること",q:"「いつか家族が増えたら」と思ったとき、お金で最初に気になるのは？",h:"今の気持ちにいちばん近いものを選んでください",
+  a:["いつ・いくら必要になるのか、目安を知りたい","子どもが生まれたあと、働き方や毎月の家計がどう変わるのか知りたい","何から調べればいいのか、まだよくわからない"]},
+ {i:"doc",tag:"もらえるお金・制度",q:"出産一時金や育休中の給付金など、「もらえるお金」についてはどのくらいご存じですか？",h:"申請しないと受け取れないお金もあります",
+  a:["名前は聞くけれど、結局いくら自己負担になるのかわからない","育休中の収入がどうなるのか、生活できるのか知りたい","ほとんど知らないので、イチから教えてほしい"]},
+ {i:"umb",tag:"もしもの備え",q:"妊娠中の入院や帝王切開など、想定外の出費への備えはイメージできていますか？",h:"費用だけでなく、休業や収入の変化も大切な視点です",
+  a:["公的な保障でどこまで賄えるのか、確認しておきたい","収入が減っても暮らしが回るよう、家計にゆとりを作りたい","そもそも何が起こりうるのか、基本から聞いておきたい"]},
+ {i:"chat",tag:"情報収集とふたりの話し合い",q:"お金のことを調べたり、パートナーと話したりするとき、いちばん近い気持ちは？",h:"SNSの体験談は、家庭ごとに条件が違うので迷いやすいものです",
+  a:["ネットの情報ではなく、FPから根拠のある数字を聞いて整理したい","ひとりで抱え込まず、ふたりで自然に話せるきっかけがほしい","情報が多すぎて疲れるので、大事な点だけ知りたい"]},
+ {i:"star",tag:"持ち帰りたいもの",q:"今日ひとつ手に入るなら、いちばんうれしいのは？",h:"最後の質問です。直感で選んでください",
+  a:["教育費までの見通しと、目標の貯蓄額が見えること","育休や働き方が変わっても続けられる、家計のコツがわかること","「まずここから」と思える、お金の基礎がわかること"]}
+];
+const R={
+ A:{n:"見通しプランナー",s:"数字で見通しが立つと、安心して動けるタイプ",
+    cm:"あいまいな不安を、そのままにしておけないあなた。いつ・いくら必要かが見えると、気持ちがぐっと軽くなり、次の行動に移れる人です。",
+    tip:"出産育児一時金や出産手当金などの公的なお金を差し引くと、実質いくら備えればよいかが見えてきます。妊活から出産、その先の教育費まで、時期ごとに整理してみましょう。",
+    br:"早めに知って、安心したいあなたへ。<br>費用と制度の全体像を、プロから聞いてみませんか？",
+    mt:"見通しプランナーのあなたに向いている内容",mx:"妊活〜子育ての費用の目安と、差し引ける公的支援。必要な貯蓄額を、自分たちの数字で考えるヒントが得られます。"},
+ B:{n:"ふたり歩調タイプ",s:"働き方と家計の変化を、ふたりで話したいタイプ",
+    cm:"今の暮らしも、仕事も、ふたりの時間も大切にしたいあなた。がまんの貯蓄ではなく、パートナーと目線をそろえて、無理のない形で備えたい人です。",
+    tip:"育児休業給付金など育休中の収入の仕組みと、働き方が変わったときの毎月の収支を、ふたりで一度書き出してみましょう。話し合いが進みやすくなります。",
+    br:"ふたりのペースを大切にしたいあなたへ。<br>話し合いのきっかけを、セミナーで見つけませんか？",
+    mt:"ふたり歩調タイプのあなたに向いている内容",mx:"育休中の収入や、働き方が変わったあとの家計設計。パートナーと一緒に聞いて、そのまま話し合いに使えます。"},
+ C:{n:"はじめの一歩タイプ",s:"まず、どんなお金や制度があるかを知るところから",
+    cm:"今は具体的でなくても、いざというときに困らないよう、基本だけ知っておきたいあなた。気負わない最初の一歩が、あとで大きな安心につながります。",
+    tip:"いきなり全部を調べなくて大丈夫です。まずは「出産でかかるお金」「もらえるお金」「もしもの時の公的保障（高額療養費制度など）」の3つを、名前だけ知っておきましょう。",
+    br:"まずは基本から知りたいあなたへ。<br>むずかしい言葉なしで、お金と制度のはなしを聞いてみませんか？",
+    mt:"はじめの一歩タイプのあなたに向いている内容",mx:"専門用語をかみくだいた、初めての方向けの内容です。「何から知ればいい？」という段階でも聞けます。"}
+};
+const topics=[
+ ["coin","A","妊活・出産・子育てにかかる費用と、使える制度","出産育児一時金や手当などを差し引いて、「いつ・実質いくら」準備すれば安心かを整理します。"],
+ ["umb","C","妊娠・出産時の「もしも」への備え","入院や手術になったとき、公的保障（高額療養費制度など）でどこまで賄えるのかを解説します。"],
+ ["doc","B","育休・出産後の、無理のない家計設計","育休中の給付金や働き方の変化をふまえ、教育費まで見通した家計づくりのコツをお伝えします。"]
+];
+$("topics").innerHTML=topics.map(t=>`<li><div class="sq ${t[1]}"><svg viewBox="0 0 36 36">${ICON[t[0]]}</svg></div><div><strong>${t[2]}</strong><span>${t[3]}</span></div></li>`).join("");
 
-  function showQuestion(step) {
-    currentStep = step;
-    startPanel.classList.remove("active");
-    resultPanel.classList.remove("active");
-    seminarSection.classList.remove("visible");
-    navProgressBar.classList.add("visible");
-    questionPanels.forEach(panel => {
-      panel.classList.toggle("active", Number(panel.dataset.question) === step);
-    });
-    updateProgressUI(step);
-    scrollToDiagnosisArea();
-  }
+const diag=$("diag"),panel=$("panel"),sem=$("sem");
+const ans=[];let step=0;
+const goto=el=>el.scrollIntoView({behavior:"smooth",block:"start"});
 
-  function decideWinner() {
-    const counts = { A: 0, B: 0, C: 0 };
-    selectedAnswers.forEach(ans => { counts[ans] += 1; });
-    const maxScore = Math.max(counts.A, counts.B, counts.C);
-    const tied = ["A", "B", "C"].filter(t => counts[t] === maxScore);
-    if (tied.length === 1) return tied[0];
-    for (let i = selectedAnswers.length - 1; i >= 0; i--) {
-      if (tied.includes(selectedAnswers[i])) return selectedAnswers[i];
-    }
-    return tied[0];
-  }
-
-  function showResult() {
-    const winner = decideWinner();
-    const data = resultData[winner];
-
-    navProgressBar.classList.remove("visible");
-    startPanel.classList.remove("active");
-    questionPanels.forEach(p => p.classList.remove("active"));
-
-    resultCard.setAttribute("data-theme", winner);
-    document.getElementById("resultLabel").textContent = data.label;
-    document.getElementById("resultHeading").innerHTML = data.heading;
-    document.getElementById("resultIllustration").innerHTML = data.illustration;
-    document.getElementById("resultComment").innerHTML = data.comment;
-    document.getElementById("resultHint").innerHTML = data.hint;
-
-    document.getElementById("personalBridgeCopy").innerHTML = data.bridgeCopy;
-
-    resultPanel.classList.add("active");
-    seminarSection.classList.add("visible");
-
-    if (typeof lucide !== "undefined") {
-      lucide.createIcons();
-    }
-    scrollToDiagnosisArea();
-  }
-
-  document.getElementById("startBtn").addEventListener("click", () => {
-    showQuestion(1);
-  });
-
-  backStepBtn.addEventListener("click", () => {
-    if (currentStep <= 1) {
-      showStart();
-    } else {
-      selectedAnswers.pop();
-      showQuestion(currentStep - 1);
-    }
-  });
-
-  document.getElementById("resultBackBtn").addEventListener("click", () => {
-    selectedAnswers.pop();
-    showQuestion(totalQuestions);
-  });
-
-  questionPanels.forEach((panel, index) => {
-    const qNum = index + 1;
-    panel.querySelectorAll(".answer-button").forEach(btn => {
-      btn.addEventListener("click", () => {
-        const type = btn.dataset.type;
-        selectedAnswers[qNum - 1] = type;
-        if (qNum < totalQuestions) {
-          showQuestion(qNum + 1);
-        } else {
-          showResult();
-        }
-      });
-    });
-  });
-
-  document.getElementById("retryBtn").addEventListener("click", () => {
-    showStart();
-  });
-
-  document.getElementById("seminarCtaLink").addEventListener("click", event => {
-    if (!SEMINAR_URL) {
-      event.preventDefault();
-      alert("公開前の設定案内：HTML内の script 冒頭にある SEMINAR_URL に、実際のセミナー詳細・申込ページのURLを設定してください。");
-      return;
-    }
-    event.currentTarget.href = SEMINAR_URL;
-  });
+let lock=false;
+function question(n){
+  step=n;lock=false;const d=Q[n-1];
+  diag.classList.add("on");sem.classList.remove("on");
+  $("tw").innerHTML=tower(ans,n-1);$("cap").textContent=n===1?"答えるたびに1段積まれます":`${n-1}段積みました`;
+  panel.className="panel";
+  panel.innerHTML=`<div class="top"><button class="back" id="back" type="button">‹ 前の質問へ</button><span class="count">${n} / 5</span></div><p class="theme">${d.tag}</p><h2 class="q">${d.q}</h2><p class="hint">${d.h}</p><div class="ans">${d.a.map((t,i)=>{const k="ABC"[i];return `<button class="a" type="button" data-t="${k}"><span class="k ${k}">${k}</span><span class="t">${t}</span></button>`}).join("")}</div>`;
+  $("back").addEventListener("click",()=>{if(step<=1){diag.classList.remove("on");ans.length=0;goto($("top"))}else{ans.pop();question(step-1)}});
+  goto(diag);
+  panel.querySelectorAll(".a").forEach(b=>b.addEventListener("click",()=>{if(lock)return;lock=true;ans[n-1]=b.dataset.t;n<5?question(n+1):result()}));
+}
+function winner(){
+  const c={A:0,B:0,C:0};ans.forEach(a=>c[a]++);
+  const m=Math.max(c.A,c.B,c.C),tie=["A","B","C"].filter(t=>c[t]===m);
+  if(tie.length===1)return tie[0];
+  for(let i=ans.length-1;i>=0;i--)if(tie.includes(ans[i]))return ans[i];
+  return tie[0];
+}
+function result(){
+  const w=winner(),r=R[w];
+  $("tw").innerHTML=tower(ans,-1,w);$("cap").textContent="ふたりのタワーが完成しました";
+  panel.className="panel res";panel.dataset.t=w;
+  panel.innerHTML=`<span class="badge">あなたのタイプ</span><h2>${r.n}</h2><p class="sub">${r.s}</p><p class="cm">${r.cm}</p><div class="tip"><h3>いまのふたりへ、準備のヒント</h3><p>${r.tip}</p></div><p class="disc">※この診断は回答の傾向にもとづく情報整理のための簡易コンテンツです。個別の家計診断やライフプランの判定ではありません。制度の内容や金額は変更される場合があります。</p>`;
+  $("bridge").innerHTML=r.br;$("meT").textContent=r.mt;$("meX").textContent=r.mx;
+  sem.classList.add("on");goto(diag);
+}
+$("go").addEventListener("click",()=>{ans.length=0;question(1);goto(diag)});
+$("retry").addEventListener("click",()=>{ans.length=0;sem.classList.remove("on");diag.classList.remove("on");goto($("top"))});
+$("cta").addEventListener("click",e=>{
+  if(!SEMINAR_URL){e.preventDefault();$("warn").style.display="block";return}
+  e.currentTarget.href=SEMINAR_URL;
+});
 })();
 </script>
 </body>
