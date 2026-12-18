@@ -880,6 +880,145 @@
     line-height: 1.75;
   }
 
+  /* ===== 安心・信頼感セクション（同系色で馴染む温かなイエローオレンジの帯デザイン） ===== */
+  .trust-band {
+    margin: 8px 0 22px;
+    padding: 24px 20px 20px;
+    background:
+      radial-gradient(ellipse 80% 60% at 88% 12%, rgba(255, 255, 255, 0.6), transparent 65%),
+      linear-gradient(155deg, #fdf3e1 0%, #faebd0 58%, #fbeee2 100%);
+    border-top: 1.5px solid rgba(214, 146, 72, 0.44);
+    border-bottom: 1.5px solid rgba(214, 146, 72, 0.44);
+    border-radius: 16px;
+    text-align: center;
+    position: relative;
+    color: var(--ink);
+    box-shadow: 0 12px 28px -14px rgba(189, 118, 52, 0.14);
+  }
+
+  .trust-bridge-copy {
+    margin: 0 0 12px;
+    font-family: "Shippori Mincho", serif;
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: #b46525;
+    line-height: 1.7;
+    letter-spacing: 0.02em;
+  }
+
+  .trust-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 3px 13px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.9);
+    border: 1px solid rgba(214, 146, 72, 0.42);
+    color: #a85e20;
+    font-size: 0.69rem;
+    font-weight: 700;
+    letter-spacing: 0.07em;
+    margin: 0 0 10px;
+  }
+
+  .trust-eyebrow svg {
+    width: 12px;
+    height: 12px;
+    flex-shrink: 0;
+  }
+
+  .trust-heading {
+    margin: 0 0 8px;
+    font-family: "Shippori Mincho", serif;
+    font-size: clamp(1.04rem, 4.1vw, 1.2rem);
+    font-weight: 600;
+    line-height: 1.56;
+    color: var(--ink);
+    letter-spacing: 0.02em;
+  }
+
+  .trust-heading .accent {
+    color: #b46525;
+    background: linear-gradient(transparent 70%, rgba(247, 206, 134, 0.62) 70%);
+    padding: 0 2px;
+  }
+
+  .trust-lead {
+    margin: 0 auto 14px;
+    max-width: 420px;
+    font-size: 0.78rem;
+    line-height: 1.82;
+    color: var(--ink-soft);
+  }
+
+  .trust-lead strong {
+    color: #a45b1d;
+    font-weight: 700;
+  }
+
+  /* コンパクトな横並び2列アイコン */
+  .trust-pillars {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px 22px;
+    margin: 0 auto;
+    max-width: 420px;
+    padding-top: 12px;
+    border-top: 1px dashed rgba(214, 146, 72, 0.4);
+  }
+
+  .trust-pillar {
+    display: inline-flex;
+    flex-direction: row;
+    align-items: center;
+    text-align: left;
+    gap: 8px;
+  }
+
+  .trust-pillar-icon {
+    flex: 0 0 30px;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: #ffffff;
+    border: 1px solid rgba(214, 146, 72, 0.38);
+    color: #c27128;
+    box-shadow: 0 3px 8px rgba(189, 118, 52, 0.1);
+  }
+
+  .trust-pillar-icon.t2 { color: #c27128; border-color: rgba(214, 146, 72, 0.42); }
+  .trust-pillar-icon.t3 { color: #9c6a24; border-color: rgba(200, 159, 109, 0.45); }
+
+  .trust-pillar-icon svg {
+    width: 14px;
+    height: 14px;
+  }
+
+  .trust-pillar-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.25;
+  }
+
+  .trust-pillar strong {
+    font-family: "Shippori Mincho", serif;
+    font-size: 0.74rem;
+    font-weight: 600;
+    color: var(--ink);
+    line-height: 1.3;
+  }
+
+  .trust-pillar span {
+    font-size: 0.64rem;
+    color: var(--muted);
+    line-height: 1.3;
+    margin-top: 1px;
+  }
+
   .seminar-card {
     border-radius: 26px;
     padding: 30px 24px 28px;
@@ -961,7 +1100,7 @@
   }
 
   .seminar-lead {
-    margin: 0 auto;
+    margin: 10px auto 0;
     max-width: 420px;
     font-size: 0.81rem;
     line-height: 1.86;
@@ -1026,43 +1165,52 @@
 
   .curriculum-grid {
     display: grid;
-    gap: 10px;
+    gap: 2px;
+    margin: 0 auto;
+    max-width: 420px;
   }
 
   .curriculum-card {
     display: flex;
-    align-items: flex-start;
-    gap: 12px;
-    padding: 14px 15px;
-    border-radius: 16px;
-    background: rgba(255, 255, 255, 0.92);
-    border: 1px solid rgba(206, 170, 146, 0.28);
-    box-shadow: 0 3px 10px rgba(140, 96, 70, 0.03);
-    text-align: left;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 10px 6px;
+    border-radius: 0;
+    background: transparent;
+    border: 0;
+    border-bottom: 1px dashed rgba(206, 170, 146, 0.32);
+    box-shadow: none;
+    text-align: center;
+  }
+
+  .curriculum-card:last-child {
+    border-bottom: 0;
   }
 
   .curriculum-icon {
-    flex: 0 0 36px;
-    width: 36px;
-    height: 36px;
-    border-radius: 12px;
+    flex: 0 0 24px;
+    width: 24px;
+    height: 24px;
+    border-radius: 0;
     display: grid;
     place-items: center;
-    margin-top: 1px;
+    background: transparent;
   }
 
   .curriculum-icon svg {
-    width: 17px;
-    height: 17px;
+    width: 19px;
+    height: 19px;
+    stroke-width: 2;
   }
 
-  .curriculum-icon.c1 { background: var(--apricot-soft); color: var(--apricot-deep); }
-  .curriculum-icon.c2 { background: var(--rose-soft); color: var(--rose-deep); }
+  .curriculum-icon.c1 { color: var(--apricot-deep); }
+  .curriculum-icon.c2 { color: var(--rose-deep); }
   .curriculum-icon.c2 svg { transform: scaleX(-1); }
-  .curriculum-icon.c3 { background: var(--sky-soft); color: var(--sky); }
+  .curriculum-icon.c3 { color: var(--sky); }
 
   .curriculum-body {
-    flex: 1;
+    flex: 0 1 auto;
     min-width: 0;
   }
 
@@ -1072,7 +1220,7 @@
     font-size: 0.86rem;
     font-weight: 600;
     color: var(--ink);
-    margin-bottom: 4px;
+    margin-bottom: 0;
     line-height: 1.52;
   }
 
@@ -1161,22 +1309,18 @@
     line-height: 1.65;
   }
 
-  /* ===== 個別相談案内エリア ===== */
-  .consult-box {
-    margin-top: 18px;
-    border-radius: 22px;
-    padding: 22px 22px 24px;
-    background: rgba(255, 253, 250, 0.92);
-    border: 1px solid var(--line-warm);
-    box-shadow: 0 12px 32px -12px rgba(102, 70, 52, 0.08);
+  /* ===== 個別相談案内エリア（セミナー枠内下部・枠なし統合） ===== */
+  .consult-inline {
+    margin-top: 22px;
+    padding-top: 20px;
+    border-top: 1px dashed rgba(198, 156, 124, 0.4);
     text-align: center;
-    position: relative;
   }
 
   .consult-lead {
-    margin: 0 auto 14px;
-    font-size: 0.81rem;
-    line-height: 1.85;
+    margin: 0 auto 12px;
+    font-size: 0.79rem;
+    line-height: 1.8;
     color: var(--ink-soft);
   }
 
@@ -1186,25 +1330,25 @@
     justify-content: center;
     gap: 8px;
     width: 100%;
-    max-width: 340px;
+    max-width: 320px;
     min-height: 48px;
     padding: 12px 22px;
     border-radius: 999px;
-    background: #fff;
-    border: 1.5px solid var(--apricot);
+    background: linear-gradient(135deg, #fdf0e8 0%, #fae6df 100%);
+    border: 1.5px solid rgba(214, 126, 86, 0.55);
     color: var(--apricot-deep);
     font-size: 0.85rem;
     font-weight: 700;
     letter-spacing: 0.04em;
     text-decoration: none;
-    box-shadow: 0 6px 18px -6px rgba(189, 99, 60, 0.16);
-    transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), background 0.2s ease, box-shadow 0.2s ease;
+    box-shadow: 0 6px 16px -6px rgba(189, 99, 60, 0.2);
+    transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), background 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
   }
 
   .consult-cta-button:hover {
     transform: translateY(-2px);
-    background: var(--apricot-soft);
-    box-shadow: 0 10px 24px -6px rgba(189, 99, 60, 0.24);
+    background: linear-gradient(135deg, #fbe6d8 0%, #f6d9d0 100%);
+    box-shadow: 0 10px 22px -6px rgba(189, 99, 60, 0.28);
   }
 
   .consult-cta-button svg {
@@ -1279,11 +1423,14 @@
     .site-shell { padding: 24px 13px 42px; }
     .card-surface, .seminar-card { border-radius: 22px; padding: 26px 18px 24px; }
     .card-surface::before, .seminar-card::before { inset: 5px; border-radius: 17px; }
+    .trust-band { padding: 22px 14px 20px; }
+    .trust-pillars { gap: 6px; }
+    .trust-pillar strong { font-size: 0.7rem; }
     .check-preview { padding: 14px 15px; }
     .answer-button { border-radius: 16px; padding: 13px 14px; gap: 11px; }
     .answer-copy { font-size: 0.82rem; }
     .result-heading { font-size: clamp(0.9rem, 3.85vw, 1.12rem); }
-    .curriculum-card { padding: 13px 13px; }
+    .curriculum-card { padding: 10px 4px; }
     .seminar-cta-button { font-size: 0.86rem; padding: 14px 18px; }
   }
 
@@ -1729,10 +1876,39 @@
 
     <!-- ===== セミナー案内エリア ===== -->
     <section class="seminar-section" id="seminarSection">
-      <div class="bridge-ribbon">
-        <div class="bridge-connector" aria-hidden="true"></div>
-        <div class="bridge-bubble" id="personalBridgeCopy">
-          妊活や将来のお金にまつわる知識を、プロから分かりやすく学んでみませんか？
+      <div class="bridge-connector" aria-hidden="true"></div>
+
+      <!-- 枠を外して背景に馴染ませた信頼感・特典セクション -->
+      <div class="trust-band">
+        <p class="trust-bridge-copy" id="personalBridgeCopy">
+          妊活にまつわるお金の知識を、<br>元BPプランナーのFPから分かりやすく学んでみませんか？
+        </p>
+        <span class="trust-eyebrow">
+          <i data-lucide="award"></i>
+          BPメンバーズクラブ特典
+        </span>
+        <h3 class="trust-heading">
+          結婚式のあとも続く、<span class="accent">安心のライフサポート</span>
+        </h3>
+        <p class="trust-lead">
+          「BPメンバーズクラブ」の特典として、当社グループ会社<strong>「マネースマート」のFP</strong>がご結婚式後の暮らしもサポートいたします。セミナーや個別相談は<strong>BPのOB・OGのご夫婦</strong>にも多くご利用いただいていますので、初めての方もぜひお気軽にご参加ください。
+        </p>
+
+        <div class="trust-pillars">
+          <div class="trust-pillar">
+            <div class="trust-pillar-icon t2"><i data-lucide="gift"></i></div>
+            <div class="trust-pillar-text">
+              <strong>参加・相談 ずっと無料</strong>
+              <span>メンバーズ特典</span>
+            </div>
+          </div>
+          <div class="trust-pillar">
+            <div class="trust-pillar-icon t3"><i data-lucide="shield-check"></i></div>
+            <div class="trust-pillar-text">
+              <strong>無理な勧誘 一切なし</strong>
+              <span>情報収集のみOK</span>
+            </div>
+          </div>
         </div>
       </div>
 
@@ -1743,24 +1919,15 @@
         <div class="seminar-header">
           <div class="seminar-kicker-row">
             <span class="seminar-tag-free">参加無料・オンライン</span>
-            <span class="seminar-tag-fp">FP（お金の専門家）が解説</span>
+            <span class="seminar-tag-fp">マネースマートFPが解説</span>
           </div>
           <h2 class="seminar-title">
             おふたりの未来がぐっと安心になる<br>
             <span class="hl">「妊活・出産・</span><span class="ib"><span class="hl">子育てのお金」</span>講座</span>
           </h2>
           <p class="seminar-lead">
-            ネット検索だけでは分かりにくい費用や制度、その後の家計設計まで、FPがわかりやすく整理してお伝えします。
+            必要な費用の目安から公的制度、急な入院の備え、出産後の家計設計まで。「何から始めればいい？」がすっきり整理でき、おふたりらしい備え方が見つかります。
           </p>
-        </div>
-
-        <!-- 診断タイプ別の注目ポイント -->
-        <div class="personal-focus-box">
-          <p class="personal-focus-label">
-            <i data-lucide="sparkles"></i>
-            <span id="personalFocusTitle">あなたのタイプに特に役立つポイント</span>
-          </p>
-          <p class="personal-focus-text" id="personalFocusText"></p>
         </div>
 
         <!-- サクッと読める3つの学べること -->
@@ -1770,7 +1937,6 @@
             <div class="curriculum-icon c1"><i data-lucide="coins"></i></div>
             <div class="curriculum-body">
               <strong>妊活〜出産・子育ての「リアルな費用」と支援制度</strong>
-              <p>一時金や手当などの公的サポートを差し引いて、「いつ・実質いくら準備すれば安心か」がすっきりわかります。</p>
             </div>
           </div>
 
@@ -1778,7 +1944,6 @@
             <div class="curriculum-icon c2"><i data-lucide="umbrella"></i></div>
             <div class="curriculum-body">
               <strong>急な入院など「妊娠・出産時のもしも」への備え</strong>
-              <p>「急な入院になったらいくらかかる？今の貯蓄や公的保障で賄える？」など、知っておくと心強い備え方を解説します。</p>
             </div>
           </div>
 
@@ -1786,7 +1951,6 @@
             <div class="curriculum-icon c3"><i data-lucide="home"></i></div>
             <div class="curriculum-body">
               <strong>育休・出産後の「無理のないおふたりの家計設計」</strong>
-              <p>働き方や収入の変化から将来の教育費まで、今の暮らしも楽しみながらおふたりらしく備えるコツが学べます。</p>
             </div>
           </div>
         </div>
@@ -1796,7 +1960,7 @@
           <span class="join-chip"><i data-lucide="video-off"></i>カメラ・マイクOFFでの参加OK</span>
           <span class="join-chip"><i data-lucide="users"></i>おひとり・ご夫婦どちらも歓迎</span>
           <span class="join-chip"><i data-lucide="coffee"></i>まだ予定が先でもOK</span>
-          <span class="join-chip"><i data-lucide="shield-check"></i>無理な勧誘なし</span>
+          <span class="join-chip"><i data-lucide="smartphone"></i>スマホで視聴OK</span>
         </div>
 
         <!-- 申し込みボタン -->
@@ -1809,17 +1973,17 @@
             ※スマホから簡単1分<br>まずは情報収集だけのご参加も大歓迎です
           </p>
         </div>
-      </div>
 
-      <!-- 個別相談案内 -->
-      <div class="consult-box">
-        <p class="consult-lead">
-          「おふたりの状況に合わせてFPと直接話したい」という方は、ぜひ個別相談をご利用ください。
-        </p>
-        <a class="consult-cta-button" href="https://forms.gle/ZKc7iFSYqfWxuNuV6" target="_blank" rel="noopener noreferrer">
-          <span>個別相談はこちらから</span>
-          <i data-lucide="arrow-right"></i>
-        </a>
+        <!-- 個別相談案内（セミナー枠内に統合） -->
+        <div class="consult-inline">
+          <p class="consult-lead">
+            「おふたりの状況に合わせてFPと直接話したい」という方は、ぜひ個別相談をご利用ください。
+          </p>
+          <a class="consult-cta-button" href="https://forms.gle/ZKc7iFSYqfWxuNuV6" target="_blank" rel="noopener noreferrer">
+            <span>無料個別相談はこちらから</span>
+            <i data-lucide="arrow-right"></i>
+          </a>
+        </div>
       </div>
 
       <div class="retry-wrap">
@@ -1895,7 +2059,7 @@
       `,
       comment: "将来の家族や暮らしを見据えて、「早めに正しいお金の情報を知って備えておきたい」と考えられる誠実なあなた。<br>曖昧な不安をそのままにせず、疑問を一つ一つクリアにしていくことで、確かな安心へと変えていける頼もしい堅実タイプです。",
       hint: "妊活から出産・子育てまでにかかる費用の全体像と、使える公的サポート（一時金や手当、急な入院時の保障など）をあわせて知っておくと、実際に準備しておきたい目標貯蓄額が見えてぐっと安心できます。",
-      bridgeCopy: "一つ一つ整理して安心したいあなたへ。<br>妊活にまつわるお金の知識を、プロから分かりやすく学んでみませんか？",
+      bridgeCopy: "一つ一つ整理して安心したいあなたへ。<br>妊活にまつわるお金の知識を、<br>元BPプランナーのFPから分かりやすく学んでみませんか？",
       focusTitle: "堅実タイプのあなたにおすすめのポイント",
       focusText: "妊活〜子育ての費用目安や、急な入院など「もしも」の時に使えるサポートまで、気になる資金計画のコツを根拠ある数字とともに分かりやすく学べます。"
     },
@@ -1927,7 +2091,7 @@
       `,
       comment: "おふたりの時間やキャリア、今の生活ペースも大切にしながら、無理なく将来のお金を整えたいあなた。<br>我慢ばかりの貯蓄ではなく、今の暮らしの心地よさと将来の安心を上手に両立できる素敵なバランス感覚を持っています。",
       hint: "出産後の生活費や、育休・働き方の変化でおふたりの家計がどう変わるかをざっくり知っておくと、今の暮らしも楽しみながら無理のないペースで将来を話し合えます。",
-      bridgeCopy: "おふたりのペースを大切にしたいあなたへ。<br>妊活や暮らしにまつわる知識を、プロから気軽に学んでみませんか？",
+      bridgeCopy: "おふたりのペースを大切にしたいあなたへ。<br>妊活にまつわるお金の知識を、<br>元BPプランナーのFPから分かりやすく学んでみませんか？",
       focusTitle: "バランスタイプのあなたにおすすめのポイント",
       focusText: "育休や働き方の変化に合わせた、無理のない家計設計のコツがわかり、おふたりで将来を楽しく話すきっかけにもぴったりです。"
     },
@@ -1960,7 +2124,7 @@
       `,
       comment: "今のおふたりの毎日を大切にしながら、気負わず自然体で将来を考えられるあなた。<br>「まだ具体的じゃないけれど、いざという時に困らないようまずは基本から知っておこう」と一歩踏み出せる柔軟さは、これからのおふたりを支える心強い味方になります。",
       hint: "最初から難しいことを調べなくても大丈夫。まずは「どんな費用がかかり、どんな補助金やサポートがあるのか」のお金の基礎だけを気軽に知っておくことが、将来の心強いお守りになります。",
-      bridgeCopy: "まずは基本から知りたいあなたへ。<br>妊活にまつわるお金や制度を、プロから気楽に学んでみませんか？",
+      bridgeCopy: "まずは基本から知りたいあなたへ。<br>妊活にまつわるお金の知識を、<br>元BPプランナーのFPから分かりやすく学んでみませんか？",
       focusTitle: "自然体タイプのあなたにおすすめのポイント",
       focusText: "専門用語をかみ砕いた初心者向けの分かりやすい内容なので、「何から知ればいいかわからない」という方でもお金の基礎から安心して気軽に聞けます。"
     }
@@ -2039,8 +2203,6 @@
     document.getElementById("resultHint").innerHTML = data.hint;
 
     document.getElementById("personalBridgeCopy").innerHTML = data.bridgeCopy;
-    document.getElementById("personalFocusTitle").innerHTML = data.focusTitle;
-    document.getElementById("personalFocusText").innerHTML = data.focusText;
 
     resultPanel.classList.add("active");
     seminarSection.classList.add("visible");
