@@ -900,10 +900,15 @@
     margin: 0 0 12px;
     font-family: "Shippori Mincho", serif;
     font-size: 0.84rem;
-    font-weight: 600;
+    font-weight: 500;
     color: #b46525;
-    line-height: 1.7;
+    line-height: 1.72;
     letter-spacing: 0.02em;
+  }
+
+  .trust-bridge-copy strong {
+    font-weight: 700;
+    color: #9e4f12;
   }
 
   .trust-eyebrow {
@@ -1166,16 +1171,15 @@
   .curriculum-grid {
     display: grid;
     gap: 2px;
-    margin: 0 auto;
-    max-width: 420px;
+    margin: 0 -10px;
   }
 
   .curriculum-card {
     display: flex;
     align-items: center;
     justify-content: center;
-    gap: 8px;
-    padding: 10px 6px;
+    gap: 6px;
+    padding: 10px 0;
     border-radius: 0;
     background: transparent;
     border: 0;
@@ -1189,9 +1193,9 @@
   }
 
   .curriculum-icon {
-    flex: 0 0 24px;
-    width: 24px;
-    height: 24px;
+    flex: 0 0 18px;
+    width: 18px;
+    height: 18px;
     border-radius: 0;
     display: grid;
     place-items: center;
@@ -1199,8 +1203,8 @@
   }
 
   .curriculum-icon svg {
-    width: 19px;
-    height: 19px;
+    width: 16px;
+    height: 16px;
     stroke-width: 2;
   }
 
@@ -1216,12 +1220,14 @@
 
   .curriculum-body strong {
     display: block;
-    font-family: "Shippori Mincho", serif;
-    font-size: 0.86rem;
-    font-weight: 600;
+    font-family: "Zen Kaku Gothic New", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    font-size: clamp(0.76rem, 3.45vw, 0.88rem);
+    font-weight: 700;
+    letter-spacing: -0.02em;
     color: var(--ink);
     margin-bottom: 0;
-    line-height: 1.52;
+    line-height: 1.45;
+    white-space: nowrap;
   }
 
   .curriculum-body p {
@@ -1430,7 +1436,8 @@
     .answer-button { border-radius: 16px; padding: 13px 14px; gap: 11px; }
     .answer-copy { font-size: 0.82rem; }
     .result-heading { font-size: clamp(0.9rem, 3.85vw, 1.12rem); }
-    .curriculum-card { padding: 10px 4px; }
+    .curriculum-grid { margin: 0 -8px; }
+    .curriculum-card { padding: 10px 0; }
     .seminar-cta-button { font-size: 0.86rem; padding: 14px 18px; }
   }
 
@@ -1881,7 +1888,7 @@
       <!-- 枠を外して背景に馴染ませた信頼感・特典セクション -->
       <div class="trust-band">
         <p class="trust-bridge-copy" id="personalBridgeCopy">
-          妊活にまつわるお金の知識を、<br>元BPプランナーのFPから分かりやすく学んでみませんか？
+          妊活にまつわるお金の知識を、<br><strong>元BPプランナーのFP</strong>から<br>分かりやすく学んでみませんか？
         </p>
         <span class="trust-eyebrow">
           <i data-lucide="award"></i>
@@ -2059,7 +2066,7 @@
       `,
       comment: "将来の家族や暮らしを見据えて、「早めに正しいお金の情報を知って備えておきたい」と考えられる誠実なあなた。<br>曖昧な不安をそのままにせず、疑問を一つ一つクリアにしていくことで、確かな安心へと変えていける頼もしい堅実タイプです。",
       hint: "妊活から出産・子育てまでにかかる費用の全体像と、使える公的サポート（一時金や手当、急な入院時の保障など）をあわせて知っておくと、実際に準備しておきたい目標貯蓄額が見えてぐっと安心できます。",
-      bridgeCopy: "一つ一つ整理して安心したいあなたへ。<br>妊活にまつわるお金の知識を、<br>元BPプランナーのFPから分かりやすく学んでみませんか？",
+      bridgeCopy: "一つ一つ整理して安心したいあなたへ。<br>妊活にまつわるお金の知識を、<br><strong>元BPプランナーのFP</strong>から<br>分かりやすく学んでみませんか？",
       focusTitle: "堅実タイプのあなたにおすすめのポイント",
       focusText: "妊活〜子育ての費用目安や、急な入院など「もしも」の時に使えるサポートまで、気になる資金計画のコツを根拠ある数字とともに分かりやすく学べます。"
     },
@@ -2091,7 +2098,7 @@
       `,
       comment: "おふたりの時間やキャリア、今の生活ペースも大切にしながら、無理なく将来のお金を整えたいあなた。<br>我慢ばかりの貯蓄ではなく、今の暮らしの心地よさと将来の安心を上手に両立できる素敵なバランス感覚を持っています。",
       hint: "出産後の生活費や、育休・働き方の変化でおふたりの家計がどう変わるかをざっくり知っておくと、今の暮らしも楽しみながら無理のないペースで将来を話し合えます。",
-      bridgeCopy: "おふたりのペースを大切にしたいあなたへ。<br>妊活にまつわるお金の知識を、<br>元BPプランナーのFPから分かりやすく学んでみませんか？",
+      bridgeCopy: "おふたりのペースを大切にしたいあなたへ。<br>妊活にまつわるお金の知識を、<br><strong>元BPプランナーのFP</strong>から<br>分かりやすく学んでみませんか？",
       focusTitle: "バランスタイプのあなたにおすすめのポイント",
       focusText: "育休や働き方の変化に合わせた、無理のない家計設計のコツがわかり、おふたりで将来を楽しく話すきっかけにもぴったりです。"
     },
@@ -2124,7 +2131,7 @@
       `,
       comment: "今のおふたりの毎日を大切にしながら、気負わず自然体で将来を考えられるあなた。<br>「まだ具体的じゃないけれど、いざという時に困らないようまずは基本から知っておこう」と一歩踏み出せる柔軟さは、これからのおふたりを支える心強い味方になります。",
       hint: "最初から難しいことを調べなくても大丈夫。まずは「どんな費用がかかり、どんな補助金やサポートがあるのか」のお金の基礎だけを気軽に知っておくことが、将来の心強いお守りになります。",
-      bridgeCopy: "まずは基本から知りたいあなたへ。<br>妊活にまつわるお金の知識を、<br>元BPプランナーのFPから分かりやすく学んでみませんか？",
+      bridgeCopy: "まずは基本から知りたいあなたへ。<br>妊活にまつわるお金の知識を、<br><strong>元BPプランナーのFP</strong>から<br>分かりやすく学んでみませんか？",
       focusTitle: "自然体タイプのあなたにおすすめのポイント",
       focusText: "専門用語をかみ砕いた初心者向けの分かりやすい内容なので、「何から知ればいいかわからない」という方でもお金の基礎から安心して気軽に聞けます。"
     }
